@@ -1,0 +1,1001 @@
+﻿order_id,customer_id,order_date,order_time,item_name,category,quantity,price_per_item,total_amount,payment_method,delivery_time_minutes,delivery_fee,order_status,customer_location,rating
+ORD-00001,CUST-5741,9/30/2024,15:05:07,Nuggets,Fast Food,1,647.08,647.08,Credit Card,0,29,Pending,Paranaque,
+ORD-00002,CUST-3664,12/2/2024,12:12:47,Margherita Pizza,Pizza,4,766.98,3067.92,GCash,73,69,Delivered,Navotas,4.6
+ORD-00003,CUST-3803,3/22/2024,08:44:49,Cobb Salad,Salad,1,533.73,533.73,Cash on Delivery,0,69,Cancelled,Paranaque,
+ORD-00004,CUST-1916,3/4/2024,11:01:17,Shrimp Scampi,Seafood,4,544.87,2179.48,Debit Card,86,29,Delivered,BGC Taguig,4.2
+ORD-00005,CUST-6155,11/8/2024,15:34:14,Tempura,Japanese,4,700.48,2801.92,Debit Card,23,29,Delivered,Dasmariñas Cavite,4.8
+ORD-00006,CUST-9830,6/2/2024,15:33:23,Shrimp Scampi,Seafood,2,544.87,1089.74,GCash,32,29,Delivered,Antipolo Rizal,4.4
+ORD-00007,CUST-2489,6/15/2024,09:17:33,Iced Tea,Beverage,4,556.26,2225.04,Credit Card,43,29,Delivered,Mandaluyong,3.8
+ORD-00008,CUST-7304,2/29/2024,08:35:03,Spaghetti Carbonara,Pasta,4,248.35,993.4,PayMaya,0,0,Cancelled,Cainta Rizal,
+ORD-00009,CUST-2876,6/30/2024,18:32:28,Chocolate Cake,Dessert,3,829.3,2487.9,PayPal,0,0,Cancelled,Imus Cavite,
+ORD-00010,CUST-1053,10/18/2024,14:41:18,Cobb Salad,Salad,3,533.73,1601.19,PayPal,52,49,Delivered,Muntinlupa,2.9
+ORD-00011,CUST-4258,7/13/2024,09:48:02,Lasagna,Pasta,5,469.12,2345.6,Debit Card,53,69,Delivered,Navotas,3.8
+ORD-00012,CUST-1009,10/23/2024,03:06:56,Spaghetti Carbonara,Pasta,5,248.35,1241.75,Cash on Delivery,0,59,Refunded,Malabon,
+ORD-00013,CUST-2290,7/8/2024,18:08:07,Fries,Fast Food,1,99.26,99.26,Credit Card,54,29,Delivered,Dasmariñas Cavite,2.6
+ORD-00014,CUST-3103,11/12/2024,21:53:16,Nuggets,Fast Food,5,647.08,3235.4,PayPal,0,29,Refunded,Dasmariñas Cavite,
+ORD-00015,CUST-7932,8/1/2024,12:32:27,Spaghetti Carbonara,Pasta,3,248.35,745.05,Debit Card,0,59,Cancelled,Imus Cavite,
+ORD-00016,CUST-8397,10/20/2024,07:34:54,Penne Arrabiata,Pasta,3,100.43,301.29,Credit Card,62,49,Delivered,Paranaque,4.7
+ORD-00017,CUST-4608,3/28/2024,06:19:51,Nuggets,Fast Food,3,647.08,1941.24,Credit Card,90,59,Delivered,Quezon City,3.1
+ORD-00018,CUST-4899,10/1/2024,21:33:20,Chicken Wings,Fast Food,2,251.87,503.74,GCash,19,39,Delivered,Dasmariñas Cavite,2.7
+ORD-00019,CUST-8744,3/24/2024,04:49:54,Cheesecake,Dessert,2,371.47,742.94,Debit Card,0,59,Pending,Dasmariñas Cavite,
+ORD-00020,CUST-7939,11/9/2024,14:25:03,Quesadilla,Mexican,2,151.41,302.82,PayMaya,27,69,Delivered,Pateros,3.6
+ORD-00021,CUST-2790,12/1/2024,11:32:31,Chicken Wings,Fast Food,1,251.87,251.87,Debit Card,66,69,Delivered,Las Piñas,3.3
+ORD-00022,CUST-5092,3/14/2024,20:52:31,Cheesecake,Dessert,4,371.47,1485.88,Credit Card,69,29,Delivered,Pateros,3.2
+ORD-00023,CUST-4872,11/9/2024,19:18:47,Ice Cream,Dessert,1,505.07,505.07,Debit Card,84,0,Delivered,San Juan,4.9
+ORD-00024,CUST-1960,7/7/2024,14:30:12,Steak,Grill,2,701.49,1402.98,Debit Card,0,49,Refunded,Valenzuela,
+ORD-00025,CUST-5673,1/1/2024,20:05:22,Tacos,Mexican,3,817.05,2451.15,PayMaya,0,49,Refunded,Imus Cavite,
+ORD-00026,CUST-9883,9/14/2024,01:05:15,BBQ Ribs,Grill,2,641.89,1283.78,Credit Card,52,29,Delivered,Malabon,4.9
+ORD-00027,CUST-9320,1/23/2024,04:49:08,Chicken Wings,Fast Food,5,251.87,1259.35,Credit Card,79,59,Delivered,Marikina City,2.9
+ORD-00028,CUST-7615,1/27/2024,14:39:54,Fruit Shake,Beverage,1,743.51,743.51,Credit Card,0,29,Pending,Antipolo Rizal,
+ORD-00029,CUST-9565,4/5/2024,14:53:36,Iced Tea,Beverage,5,556.26,2781.3,GCash,25,49,Delivered,Muntinlupa,4.1
+ORD-00030,CUST-5915,3/20/2024,07:50:01,Tempura,Japanese,2,700.48,1400.96,PayMaya,65,29,Delivered,Malabon,4.2
+ORD-00031,CUST-4492,12/26/2024,19:04:42,Nuggets,Fast Food,1,647.08,647.08,Cash on Delivery,87,0,Delivered,Muntinlupa,2.7
+ORD-00032,CUST-9900,2/21/2024,10:35:04,Green Curry,Thai,1,341.99,341.99,PayPal,62,39,Delivered,Caloocan,2.9
+ORD-00033,CUST-5905,8/25/2024,13:14:59,Chocolate Cake,Dessert,1,829.3,829.3,PayPal,0,59,Pending,Mandaluyong,
+ORD-00034,CUST-5462,12/30/2024,15:27:42,Veggie Pizza,Pizza,3,404.88,1214.64,GCash,28,69,Delivered,Cainta Rizal,3.9
+ORD-00035,CUST-5325,3/22/2024,19:12:38,Pad Thai,Thai,2,617.57,1235.14,Cash on Delivery,0,69,Pending,Dasmariñas Cavite,
+ORD-00036,CUST-5533,4/7/2024,12:37:10,Chicken Wings,Fast Food,1,251.87,251.87,Credit Card,0,49,Pending,Makati City,
+ORD-00037,CUST-1158,5/9/2024,12:58:20,Veggie Pizza,Pizza,3,404.88,1214.64,Credit Card,71,59,Delivered,Quezon City,4.3
+ORD-00038,CUST-8041,12/8/2024,23:08:53,Hawaiian Pizza,Pizza,5,102.94,514.7,Debit Card,62,59,Delivered,BGC Taguig,3.9
+ORD-00039,CUST-2684,4/29/2024,17:10:33,Tom Yum Soup,Thai,1,199.72,199.72,GCash,41,69,Delivered,Imus Cavite,3.1
+ORD-00040,CUST-4878,12/9/2024,08:43:57,Quesadilla,Mexican,5,151.41,757.05,Debit Card,0,29,Pending,Marikina City,
+ORD-00041,CUST-5065,12/8/2024,07:23:40,Quesadilla,Mexican,1,151.41,151.41,GCash,57,49,Delivered,Marikina City,4.5
+ORD-00042,CUST-8711,11/1/2024,18:51:44,Margherita Pizza,Pizza,4,766.98,3067.92,Debit Card,0,0,Refunded,Las Piñas,
+ORD-00043,CUST-4164,11/13/2024,03:08:19,Shrimp Scampi,Seafood,3,544.87,1634.61,PayMaya,44,29,Delivered,Malabon,2.6
+ORD-00044,CUST-9785,4/18/2024,04:46:07,Nuggets,Fast Food,3,647.08,1941.24,GCash,80,49,Delivered,Makati City,4.2
+ORD-00045,CUST-1626,2/14/2024,19:03:46,Greek Salad,Salad,2,249.74,499.48,Credit Card,0,39,Cancelled,Cainta Rizal,
+ORD-00046,CUST-4114,6/17/2024,18:25:40,Green Curry,Thai,3,341.99,1025.97,GCash,80,0,Delivered,BGC Taguig,3.5
+ORD-00047,CUST-4228,10/2/2024,06:21:27,Grilled Salmon,Seafood,1,154.47,154.47,GCash,0,59,Cancelled,San Juan,
+ORD-00048,CUST-9308,1/28/2024,04:12:11,Pad Thai,Thai,5,617.57,3087.85,GCash,30,69,Delivered,San Juan,4.8
+ORD-00049,CUST-4143,5/6/2024,16:14:42,Burrito,Mexican,3,339.18,1017.54,PayMaya,0,29,Cancelled,Valenzuela,
+ORD-00050,CUST-7653,9/20/2024,01:03:38,Lasagna,Pasta,5,469.12,2345.6,Cash on Delivery,0,39,Cancelled,Makati City,
+ORD-00051,CUST-8618,4/28/2024,00:19:11,Sushi Roll,Japanese,2,703.26,1406.52,PayMaya,89,59,Delivered,Pateros,4.1
+ORD-00052,CUST-9445,9/19/2024,09:18:08,Fettuccine Alfredo,Pasta,5,233.1,1165.5,PayPal,36,69,Delivered,Cainta Rizal,2.7
+ORD-00053,CUST-4680,5/10/2024,04:10:51,Pepperoni Pizza,Pizza,2,601.06,1202.12,Debit Card,0,39,Pending,Pasig City,
+ORD-00054,CUST-4185,1/10/2024,11:39:40,Hotdog,Fast Food,2,291.77,583.54,PayPal,24,49,Delivered,Valenzuela,3.5
+ORD-00055,CUST-4585,7/10/2024,23:55:45,Burrito,Mexican,2,339.18,678.36,Debit Card,15,0,Delivered,Bacoor Cavite,4.4
+ORD-00056,CUST-8612,6/29/2024,09:55:07,Chicken Wings,Fast Food,5,251.87,1259.35,PayPal,30,49,Delivered,Bacoor Cavite,2.8
+ORD-00057,CUST-9270,8/5/2024,01:33:40,Fruit Shake,Beverage,3,743.51,2230.53,PayMaya,0,49,Refunded,Imus Cavite,
+ORD-00058,CUST-5543,6/22/2024,04:12:57,Spaghetti Carbonara,Pasta,4,248.35,993.4,Cash on Delivery,48,29,Delivered,Dasmariñas Cavite,4.6
+ORD-00059,CUST-5451,8/31/2024,09:43:07,Caesar Salad,Salad,3,499.6,1498.8,GCash,24,69,Delivered,Malabon,3.2
+ORD-00060,CUST-3503,12/12/2024,19:36:48,Cheesecake,Dessert,1,371.47,371.47,PayPal,34,29,Delivered,Las Piñas,3.5
+ORD-00061,CUST-4388,1/25/2024,22:39:22,Quesadilla,Mexican,4,151.41,605.64,PayMaya,84,49,Delivered,Valenzuela,3.5
+ORD-00062,CUST-7232,12/17/2024,09:42:21,Iced Tea,Beverage,1,556.26,556.26,PayMaya,0,59,Refunded,Makati City,
+ORD-00063,CUST-9818,5/16/2024,14:37:46,Ramen,Japanese,4,85,340,PayPal,0,49,Refunded,Imus Cavite,
+ORD-00064,CUST-1475,11/6/2024,15:18:42,Fruit Shake,Beverage,2,743.51,1487.02,PayMaya,43,39,Delivered,Malabon,3.6
+ORD-00065,CUST-3091,9/16/2024,18:21:14,Burrito,Mexican,2,339.18,678.36,Cash on Delivery,0,49,Refunded,Imus Cavite,
+ORD-00066,CUST-1444,1/11/2024,11:20:43,Burrito,Mexican,5,339.18,1695.9,Credit Card,0,69,Cancelled,San Juan,
+ORD-00067,CUST-8449,2/22/2024,16:48:39,Shrimp Scampi,Seafood,2,544.87,1089.74,GCash,48,49,Delivered,Malabon,3.3
+ORD-00068,CUST-5133,10/22/2024,15:10:30,Tacos,Mexican,3,817.05,2451.15,Credit Card,0,49,Refunded,Dasmariñas Cavite,
+ORD-00069,CUST-1659,1/8/2024,12:39:55,Cheesecake,Dessert,1,371.47,371.47,Credit Card,43,69,Delivered,Paranaque,2.7
+ORD-00070,CUST-2874,3/18/2024,10:10:34,Fries,Fast Food,5,99.26,496.3,Cash on Delivery,45,29,Delivered,Las Piñas,3.7
+ORD-00071,CUST-2771,6/29/2024,14:25:51,Greek Salad,Salad,3,249.74,749.22,Cash on Delivery,29,29,Delivered,Makati City,4.9
+ORD-00072,CUST-7498,12/26/2024,17:51:21,Ramen,Japanese,5,85,425,PayPal,0,49,Pending,Las Piñas,
+ORD-00073,CUST-2983,1/30/2024,12:20:18,Iced Tea,Beverage,2,556.26,1112.52,Cash on Delivery,53,69,Delivered,BGC Taguig,4
+ORD-00074,CUST-2129,5/14/2024,20:10:25,Cheesecake,Dessert,4,371.47,1485.88,Cash on Delivery,0,39,Pending,Malabon,
+ORD-00075,CUST-8532,1/5/2024,21:55:35,Quesadilla,Mexican,4,151.41,605.64,PayPal,70,39,Delivered,Pasig City,4.1
+ORD-00076,CUST-9817,6/18/2024,03:02:03,Lasagna,Pasta,5,469.12,2345.6,PayMaya,0,39,Pending,Pateros,
+ORD-00077,CUST-8385,6/18/2024,03:50:54,Iced Tea,Beverage,3,556.26,1668.78,Debit Card,46,0,Delivered,Pateros,3.2
+ORD-00078,CUST-3979,8/9/2024,07:23:01,Lemonade,Beverage,4,524.56,2098.24,PayMaya,18,49,Delivered,Las Piñas,4.6
+ORD-00079,CUST-4130,5/17/2024,19:12:30,Greek Salad,Salad,3,249.74,749.22,Credit Card,50,59,Delivered,Paranaque,2.5
+ORD-00080,CUST-8800,10/6/2024,15:34:56,Quesadilla,Mexican,4,151.41,605.64,PayPal,0,29,Cancelled,Dasmariñas Cavite,
+ORD-00081,CUST-6016,6/23/2024,01:17:22,Fries,Fast Food,1,99.26,99.26,PayPal,43,49,Delivered,Antipolo Rizal,4.2
+ORD-00082,CUST-7971,5/23/2024,07:31:11,Steak,Grill,5,701.49,3507.45,PayPal,0,39,Cancelled,Imus Cavite,
+ORD-00083,CUST-4155,5/8/2024,11:11:54,Green Curry,Thai,4,341.99,1367.96,GCash,54,39,Delivered,Mandaluyong,3.1
+ORD-00084,CUST-9595,10/15/2024,12:09:12,Cheesecake,Dessert,2,371.47,742.94,Cash on Delivery,42,69,Delivered,Caloocan,3.7
+ORD-00085,CUST-9751,2/9/2024,00:58:16,Penne Arrabiata,Pasta,3,100.43,301.29,Debit Card,61,29,Delivered,Muntinlupa,3.3
+ORD-00086,CUST-9042,1/18/2024,16:14:13,Chicken Wings,Fast Food,5,251.87,1259.35,Credit Card,31,69,Delivered,Makati City,4.7
+ORD-00087,CUST-1841,8/10/2024,22:39:58,Sushi Roll,Japanese,4,703.26,2813.04,GCash,71,39,Delivered,Dasmariñas Cavite,3
+ORD-00088,CUST-1878,2/14/2024,07:22:09,Nuggets,Fast Food,4,647.08,2588.32,Debit Card,24,59,Delivered,Pasig City,4.1
+ORD-00089,CUST-7818,11/11/2024,00:23:31,Coffee,Beverage,3,718.64,2155.92,Cash on Delivery,46,0,Delivered,Cainta Rizal,3.9
+ORD-00090,CUST-7232,11/3/2024,02:14:19,Lemonade,Beverage,2,524.56,1049.12,PayMaya,0,59,Refunded,Pateros,
+ORD-00091,CUST-2625,4/25/2024,11:31:55,Iced Tea,Beverage,4,556.26,2225.04,Debit Card,87,59,Delivered,Las Piñas,2.7
+ORD-00092,CUST-1043,4/12/2024,18:40:50,Pepperoni Pizza,Pizza,2,601.06,1202.12,PayMaya,37,59,Delivered,Pateros,2.7
+ORD-00093,CUST-5632,9/24/2024,17:24:16,Fruit Shake,Beverage,4,743.51,2974.04,PayPal,19,29,Delivered,Pateros,3.2
+ORD-00094,CUST-4241,1/28/2024,15:26:36,Pesto Pasta,Pasta,3,580.41,1741.23,PayMaya,0,69,Refunded,Mandaluyong,
+ORD-00095,CUST-6039,7/30/2024,11:41:21,Pesto Pasta,Pasta,2,580.41,1160.82,Cash on Delivery,33,0,Delivered,Antipolo Rizal,2.6
+ORD-00096,CUST-7594,12/23/2024,18:08:12,Sushi Roll,Japanese,4,703.26,2813.04,GCash,74,69,Delivered,Bacoor Cavite,3.3
+ORD-00097,CUST-5102,7/28/2024,16:59:34,BBQ Ribs,Grill,4,641.89,2567.56,Credit Card,20,49,Delivered,Quezon City,4.3
+ORD-00098,CUST-3870,3/29/2024,21:43:48,Coffee,Beverage,5,718.64,3593.2,PayMaya,49,59,Delivered,Bacoor Cavite,2.6
+ORD-00099,CUST-9056,9/10/2024,00:30:30,Fish and Chips,Seafood,3,732.57,2197.71,Credit Card,89,49,Delivered,Dasmariñas Cavite,4.1
+ORD-00100,CUST-9117,5/15/2024,03:13:55,Quesadilla,Mexican,3,151.41,454.23,GCash,28,29,Delivered,Valenzuela,3.3
+ORD-00101,CUST-2899,11/11/2024,22:59:06,Ice Cream,Dessert,1,505.07,505.07,PayMaya,26,39,Delivered,Bacoor Cavite,3.1
+ORD-00102,CUST-6927,11/16/2024,08:52:43,Burger,Fast Food,5,572.36,2861.8,Cash on Delivery,67,0,Delivered,Dasmariñas Cavite,3
+ORD-00103,CUST-5719,8/30/2024,21:13:55,Fish and Chips,Seafood,1,732.57,732.57,PayMaya,49,59,Delivered,Dasmariñas Cavite,2.8
+ORD-00104,CUST-3594,2/17/2024,03:46:23,Fries,Fast Food,5,99.26,496.3,GCash,0,29,Refunded,Imus Cavite,
+ORD-00105,CUST-2924,1/6/2024,07:27:18,Ice Cream,Dessert,4,505.07,2020.28,PayPal,43,0,Delivered,Pasig City,3.7
+ORD-00106,CUST-7807,7/12/2024,13:11:46,Sushi Roll,Japanese,5,703.26,3516.3,PayMaya,0,39,Pending,Dasmariñas Cavite,
+ORD-00107,CUST-9327,4/4/2024,15:44:12,Shrimp Scampi,Seafood,5,544.87,2724.35,PayPal,64,29,Delivered,Pasig City,4.8
+ORD-00108,CUST-6568,12/1/2024,13:18:53,Nuggets,Fast Food,3,647.08,1941.24,Cash on Delivery,0,49,Refunded,Muntinlupa,
+ORD-00109,CUST-9022,11/14/2024,16:04:31,Burger,Fast Food,3,572.36,1717.08,Debit Card,0,39,Pending,Pateros,
+ORD-00110,CUST-6272,7/28/2024,03:56:05,Steak,Grill,3,701.49,2104.47,Debit Card,85,59,Delivered,Paranaque,3.4
+ORD-00111,CUST-1715,8/10/2024,01:32:25,Tacos,Mexican,2,817.05,1634.1,GCash,0,49,Refunded,Dasmariñas Cavite,
+ORD-00112,CUST-3492,9/30/2024,21:12:00,Tacos,Mexican,4,817.05,3268.2,PayMaya,0,69,Pending,BGC Taguig,
+ORD-00113,CUST-8486,2/19/2024,00:42:01,Grilled Chicken,Grill,5,492.9,2464.5,Credit Card,27,49,Delivered,Pasig City,2.7
+ORD-00114,CUST-7512,6/8/2024,05:16:39,Hawaiian Pizza,Pizza,1,102.94,102.94,PayPal,48,39,Delivered,Quezon City,4.1
+ORD-00115,CUST-8994,11/26/2024,19:01:40,Pad Thai,Thai,5,617.57,3087.85,Cash on Delivery,55,69,Delivered,BGC Taguig,4.3
+ORD-00116,CUST-5708,8/27/2024,19:08:21,Nuggets,Fast Food,2,647.08,1294.16,Debit Card,0,69,Pending,Quezon City,
+ORD-00117,CUST-1474,6/17/2024,12:54:26,Margherita Pizza,Pizza,1,766.98,766.98,Credit Card,36,69,Delivered,Malabon,3.2
+ORD-00118,CUST-9702,11/5/2024,04:35:41,Chicken Wings,Fast Food,3,251.87,755.61,PayMaya,62,49,Delivered,Antipolo Rizal,2.9
+ORD-00119,CUST-4945,9/21/2024,18:50:24,Lasagna,Pasta,2,469.12,938.24,PayMaya,25,59,Delivered,Antipolo Rizal,4.7
+ORD-00120,CUST-8529,2/25/2024,13:57:13,Pesto Pasta,Pasta,4,580.41,2321.64,GCash,0,39,Pending,Makati City,
+ORD-00121,CUST-3588,12/15/2024,02:26:05,Shrimp Scampi,Seafood,3,544.87,1634.61,Credit Card,0,59,Pending,Pateros,
+ORD-00122,CUST-5097,5/14/2024,04:54:18,Iced Tea,Beverage,3,556.26,1668.78,PayMaya,0,49,Pending,Caloocan,
+ORD-00123,CUST-5847,3/18/2024,08:50:13,Tacos,Mexican,4,817.05,3268.2,PayPal,45,49,Delivered,Caloocan,3.9
+ORD-00124,CUST-1803,1/9/2024,12:29:30,Burrito,Mexican,3,339.18,1017.54,Cash on Delivery,87,69,Delivered,Dasmariñas Cavite,4.4
+ORD-00125,CUST-4588,11/19/2024,10:37:16,Sushi Roll,Japanese,2,703.26,1406.52,PayPal,0,39,Cancelled,Las Piñas,
+ORD-00126,CUST-1645,8/29/2024,03:07:30,Greek Salad,Salad,2,249.74,499.48,GCash,0,0,Pending,Pateros,
+ORD-00127,CUST-2476,1/13/2024,22:58:47,Iced Tea,Beverage,3,556.26,1668.78,GCash,0,29,Pending,Malabon,
+ORD-00128,CUST-6994,10/17/2024,07:01:35,Quesadilla,Mexican,2,151.41,302.82,Cash on Delivery,31,59,Delivered,Bacoor Cavite,4.7
+ORD-00129,CUST-6549,12/20/2024,18:18:56,Cobb Salad,Salad,2,533.73,1067.46,Credit Card,76,39,Delivered,Pateros,4.4
+ORD-00130,CUST-7511,1/30/2024,05:50:27,Hawaiian Pizza,Pizza,2,102.94,205.88,Cash on Delivery,0,69,Refunded,Navotas,
+ORD-00131,CUST-5295,2/5/2024,01:41:01,Burrito,Mexican,1,339.18,339.18,Cash on Delivery,83,0,Delivered,Valenzuela,3.6
+ORD-00132,CUST-8724,11/15/2024,09:29:05,Tom Yum Soup,Thai,1,199.72,199.72,Credit Card,0,29,Pending,Cainta Rizal,
+ORD-00133,CUST-2035,12/9/2024,09:39:57,Ice Cream,Dessert,3,505.07,1515.21,PayPal,0,29,Cancelled,Pateros,
+ORD-00134,CUST-5986,12/19/2024,04:06:25,Ramen,Japanese,4,85,340,PayMaya,32,0,Delivered,Mandaluyong,4.9
+ORD-00135,CUST-9850,2/7/2024,17:53:42,Caesar Salad,Salad,5,499.6,2498,PayMaya,64,49,Delivered,Antipolo Rizal,3.4
+ORD-00136,CUST-9017,10/15/2024,06:26:55,Hawaiian Pizza,Pizza,4,102.94,411.76,Cash on Delivery,0,0,Pending,San Juan,
+ORD-00137,CUST-4559,12/30/2024,16:36:32,Cobb Salad,Salad,1,533.73,533.73,PayMaya,0,39,Pending,Pateros,
+ORD-00138,CUST-9920,4/1/2024,16:43:45,Tom Yum Soup,Thai,1,199.72,199.72,PayPal,0,39,Pending,Navotas,
+ORD-00139,CUST-4475,1/24/2024,12:22:03,Burrito,Mexican,3,339.18,1017.54,PayPal,30,49,Delivered,Cainta Rizal,2.7
+ORD-00140,CUST-4394,1/9/2024,07:03:57,Chicken Wings,Fast Food,3,251.87,755.61,Cash on Delivery,31,59,Delivered,Las Piñas,3
+ORD-00141,CUST-1046,11/11/2024,18:12:10,Pesto Pasta,Pasta,3,580.41,1741.23,GCash,0,29,Refunded,Pasig City,
+ORD-00142,CUST-2801,2/20/2024,11:36:52,Cheesecake,Dessert,3,371.47,1114.41,PayPal,0,29,Refunded,Makati City,
+ORD-00143,CUST-6304,2/21/2024,04:29:42,Burger,Fast Food,3,572.36,1717.08,Credit Card,0,29,Refunded,Marikina City,
+ORD-00144,CUST-9619,4/13/2024,01:24:16,Chicken Wings,Fast Food,2,251.87,503.74,Credit Card,0,49,Pending,Quezon City,
+ORD-00145,CUST-2786,7/3/2024,22:56:02,Fish and Chips,Seafood,3,732.57,2197.71,PayMaya,0,59,Cancelled,Bacoor Cavite,
+ORD-00146,CUST-9543,3/27/2024,00:59:36,Lemonade,Beverage,1,524.56,524.56,GCash,0,69,Pending,Pateros,
+ORD-00147,CUST-9032,9/6/2024,20:22:11,Fries,Fast Food,1,99.26,99.26,PayPal,66,49,Delivered,Pateros,4.2
+ORD-00148,CUST-2076,1/29/2024,12:58:59,Pepperoni Pizza,Pizza,3,601.06,1803.18,Debit Card,0,29,Cancelled,Muntinlupa,
+ORD-00149,CUST-7240,8/30/2024,11:03:38,Iced Tea,Beverage,5,556.26,2781.3,Cash on Delivery,0,39,Pending,Bacoor Cavite,
+ORD-00150,CUST-2624,4/24/2024,12:38:46,Shrimp Scampi,Seafood,5,544.87,2724.35,PayPal,0,49,Cancelled,Mandaluyong,
+ORD-00151,CUST-8430,11/27/2024,04:36:15,Ice Cream,Dessert,2,505.07,1010.14,PayMaya,72,29,Delivered,San Juan,3.5
+ORD-00152,CUST-3500,10/10/2024,08:28:53,Margherita Pizza,Pizza,3,766.98,2300.94,PayPal,55,69,Delivered,Dasmariñas Cavite,3.1
+ORD-00153,CUST-7105,1/27/2024,01:43:40,Pepperoni Pizza,Pizza,1,601.06,601.06,Debit Card,70,0,Delivered,Imus Cavite,4.4
+ORD-00154,CUST-3002,1/24/2024,07:03:47,Iced Tea,Beverage,5,556.26,2781.3,PayMaya,0,39,Cancelled,Navotas,
+ORD-00155,CUST-9313,12/5/2024,06:36:39,Grilled Salmon,Seafood,1,154.47,154.47,Debit Card,54,39,Delivered,Pasig City,2.8
+ORD-00156,CUST-6736,9/12/2024,01:13:33,Steak,Grill,2,701.49,1402.98,Cash on Delivery,0,0,Refunded,Navotas,
+ORD-00157,CUST-1430,2/14/2024,14:48:31,Cobb Salad,Salad,5,533.73,2668.65,Cash on Delivery,69,59,Delivered,Muntinlupa,4.9
+ORD-00158,CUST-6567,1/12/2024,05:51:47,Lasagna,Pasta,3,469.12,1407.36,GCash,0,39,Pending,Makati City,
+ORD-00159,CUST-2140,3/11/2024,10:49:20,Hawaiian Pizza,Pizza,5,102.94,514.7,Debit Card,0,49,Pending,Makati City,
+ORD-00160,CUST-7062,2/5/2024,15:14:36,Chocolate Cake,Dessert,2,829.3,1658.6,GCash,68,49,Delivered,Malabon,3.4
+ORD-00161,CUST-1815,10/28/2024,16:37:57,Coffee,Beverage,5,718.64,3593.2,PayPal,21,29,Delivered,Quezon City,2.9
+ORD-00162,CUST-9394,4/15/2024,16:10:56,Fish and Chips,Seafood,4,732.57,2930.28,Credit Card,71,49,Delivered,Navotas,3.2
+ORD-00163,CUST-8972,6/15/2024,23:05:07,BBQ Chicken Pizza,Pizza,3,146.94,440.82,Cash on Delivery,0,69,Pending,Caloocan,
+ORD-00164,CUST-1125,1/18/2024,15:19:13,Pesto Pasta,Pasta,4,580.41,2321.64,Debit Card,0,0,Cancelled,Caloocan,
+ORD-00165,CUST-8055,3/23/2024,00:50:36,Veggie Pizza,Pizza,3,404.88,1214.64,Debit Card,56,0,Delivered,Pasig City,2.5
+ORD-00166,CUST-6802,5/27/2024,15:47:24,Cheesecake,Dessert,2,371.47,742.94,Credit Card,0,59,Cancelled,Valenzuela,
+ORD-00167,CUST-8033,11/30/2024,16:13:33,Hotdog,Fast Food,4,291.77,1167.08,Cash on Delivery,73,0,Delivered,Valenzuela,4.7
+ORD-00168,CUST-3815,10/2/2024,13:00:34,Quesadilla,Mexican,3,151.41,454.23,Cash on Delivery,66,0,Delivered,Pateros,4.9
+ORD-00169,CUST-7560,11/19/2024,03:02:36,Tom Yum Soup,Thai,1,199.72,199.72,Cash on Delivery,28,29,Delivered,Quezon City,3.6
+ORD-00170,CUST-2868,6/2/2024,16:48:46,Ramen,Japanese,3,85,255,Cash on Delivery,57,29,Delivered,Bacoor Cavite,2.7
+ORD-00171,CUST-3419,3/16/2024,07:18:48,Green Curry,Thai,3,341.99,1025.97,Debit Card,0,69,Pending,Mandaluyong,
+ORD-00172,CUST-9095,2/26/2024,20:57:32,Greek Salad,Salad,2,249.74,499.48,PayMaya,34,69,Delivered,Antipolo Rizal,2.7
+ORD-00173,CUST-6295,10/22/2024,02:34:06,Iced Tea,Beverage,4,556.26,2225.04,PayPal,0,59,Pending,Malabon,
+ORD-00174,CUST-5500,2/28/2024,15:01:29,Fish and Chips,Seafood,1,732.57,732.57,Cash on Delivery,71,69,Delivered,BGC Taguig,3.3
+ORD-00175,CUST-7041,5/16/2024,16:20:21,Grilled Chicken,Grill,1,492.9,492.9,GCash,74,49,Delivered,Quezon City,2.6
+ORD-00176,CUST-7299,9/7/2024,08:43:37,Pepperoni Pizza,Pizza,5,601.06,3005.3,PayMaya,0,59,Cancelled,Antipolo Rizal,
+ORD-00177,CUST-4084,8/3/2024,06:36:10,Hotdog,Fast Food,4,291.77,1167.08,GCash,0,59,Refunded,Cainta Rizal,
+ORD-00178,CUST-6626,7/3/2024,17:11:01,Grilled Chicken,Grill,2,492.9,985.8,PayPal,72,0,Delivered,Quezon City,4.5
+ORD-00179,CUST-3600,7/14/2024,22:44:15,Lasagna,Pasta,1,469.12,469.12,GCash,71,49,Delivered,Navotas,3.8
+ORD-00180,CUST-6482,12/22/2024,11:47:27,Sushi Roll,Japanese,4,703.26,2813.04,Credit Card,58,69,Delivered,Malabon,4
+ORD-00181,CUST-3463,2/6/2024,16:51:33,Ice Cream,Dessert,4,505.07,2020.28,GCash,47,69,Delivered,Quezon City,4.6
+ORD-00182,CUST-2388,8/14/2024,07:31:33,Hawaiian Pizza,Pizza,3,102.94,308.82,GCash,65,29,Delivered,Imus Cavite,4
+ORD-00183,CUST-9624,5/26/2024,06:54:20,Pad Thai,Thai,2,617.57,1235.14,Credit Card,0,69,Pending,San Juan,
+ORD-00184,CUST-6598,7/16/2024,11:27:22,Tom Yum Soup,Thai,1,199.72,199.72,PayMaya,54,29,Delivered,Las Piñas,4.9
+ORD-00185,CUST-9843,3/28/2024,23:32:03,Veggie Pizza,Pizza,2,404.88,809.76,PayPal,52,0,Delivered,Bacoor Cavite,3.8
+ORD-00186,CUST-3712,1/15/2024,15:49:55,Pad Thai,Thai,5,617.57,3087.85,PayPal,63,29,Delivered,Pateros,2.9
+ORD-00187,CUST-4891,1/17/2024,23:14:34,Quesadilla,Mexican,3,151.41,454.23,PayMaya,0,69,Pending,Cainta Rizal,
+ORD-00188,CUST-6070,4/20/2024,15:43:14,Fish and Chips,Seafood,2,732.57,1465.14,PayMaya,0,29,Cancelled,Las Piñas,
+ORD-00189,CUST-7859,5/22/2024,20:31:34,Coffee,Beverage,4,718.64,2874.56,Debit Card,51,49,Delivered,Las Piñas,3.8
+ORD-00190,CUST-1854,11/7/2024,04:16:38,Fruit Shake,Beverage,2,743.51,1487.02,PayPal,0,39,Refunded,Dasmariñas Cavite,
+ORD-00191,CUST-3626,12/5/2024,11:21:37,Tom Yum Soup,Thai,5,199.72,998.6,GCash,81,0,Delivered,Pateros,3.2
+ORD-00192,CUST-2502,12/17/2024,14:03:55,Grilled Chicken,Grill,2,492.9,985.8,Debit Card,0,49,Refunded,Pateros,
+ORD-00193,CUST-4862,12/9/2024,13:20:49,Green Curry,Thai,1,341.99,341.99,PayMaya,21,49,Delivered,Quezon City,3.8
+ORD-00194,CUST-3392,5/25/2024,14:26:21,Pesto Pasta,Pasta,1,580.41,580.41,Debit Card,27,69,Delivered,BGC Taguig,4.1
+ORD-00195,CUST-8685,4/21/2024,09:54:35,Steak,Grill,2,701.49,1402.98,PayMaya,0,69,Refunded,Cainta Rizal,
+ORD-00196,CUST-9647,1/3/2024,00:56:40,Pepperoni Pizza,Pizza,1,601.06,601.06,PayMaya,42,29,Delivered,Mandaluyong,3.9
+ORD-00197,CUST-8489,10/28/2024,10:27:11,Sushi Roll,Japanese,2,703.26,1406.52,Credit Card,30,0,Delivered,Mandaluyong,3.1
+ORD-00198,CUST-9443,11/20/2024,22:29:41,BBQ Ribs,Grill,5,641.89,3209.45,Cash on Delivery,0,0,Cancelled,Paranaque,
+ORD-00199,CUST-7825,10/6/2024,01:19:06,Hawaiian Pizza,Pizza,3,102.94,308.82,Debit Card,15,59,Delivered,Quezon City,3.4
+ORD-00200,CUST-9312,7/22/2024,07:13:46,Tom Yum Soup,Thai,1,199.72,199.72,Cash on Delivery,0,59,Cancelled,Imus Cavite,
+ORD-00201,CUST-1266,1/8/2024,21:31:46,Tacos,Mexican,4,817.05,3268.2,GCash,64,39,Delivered,Quezon City,3.1
+ORD-00202,CUST-6447,5/13/2024,21:47:31,Caesar Salad,Salad,1,499.6,499.6,Debit Card,0,59,Refunded,BGC Taguig,
+ORD-00203,CUST-3868,5/16/2024,19:39:54,Cheesecake,Dessert,3,371.47,1114.41,PayPal,0,69,Refunded,Pateros,
+ORD-00204,CUST-2033,9/27/2024,01:29:51,Steak,Grill,2,701.49,1402.98,PayPal,0,29,Refunded,Pateros,
+ORD-00205,CUST-6080,1/15/2024,08:42:50,Sushi Roll,Japanese,2,703.26,1406.52,Cash on Delivery,40,0,Delivered,Valenzuela,3.3
+ORD-00206,CUST-6848,11/12/2024,16:08:07,Cheesecake,Dessert,4,371.47,1485.88,Credit Card,19,69,Delivered,Malabon,3
+ORD-00207,CUST-7334,4/16/2024,02:33:48,BBQ Chicken Pizza,Pizza,3,146.94,440.82,GCash,66,69,Delivered,Marikina City,3.6
+ORD-00208,CUST-5369,7/11/2024,16:56:57,BBQ Ribs,Grill,3,641.89,1925.67,Credit Card,0,59,Refunded,San Juan,
+ORD-00209,CUST-9937,1/31/2024,15:39:10,Grilled Salmon,Seafood,5,154.47,772.35,GCash,0,29,Refunded,Malabon,
+ORD-00210,CUST-6021,2/9/2024,20:16:54,Pepperoni Pizza,Pizza,3,601.06,1803.18,PayMaya,0,39,Pending,Cainta Rizal,
+ORD-00211,CUST-6759,10/5/2024,17:06:11,Grilled Salmon,Seafood,2,154.47,308.94,PayMaya,0,49,Pending,BGC Taguig,
+ORD-00212,CUST-1939,10/9/2024,06:24:04,Green Curry,Thai,5,341.99,1709.95,Credit Card,50,69,Delivered,Valenzuela,5
+ORD-00213,CUST-8179,5/21/2024,02:18:18,Grilled Chicken,Grill,2,492.9,985.8,Credit Card,33,59,Delivered,Pasig City,4.2
+ORD-00214,CUST-3513,1/27/2024,02:39:37,Caesar Salad,Salad,3,499.6,1498.8,PayPal,64,59,Delivered,Pateros,2.6
+ORD-00215,CUST-3255,5/24/2024,01:38:23,Tom Yum Soup,Thai,4,199.72,798.88,Cash on Delivery,0,0,Refunded,Navotas,
+ORD-00216,CUST-9176,6/3/2024,13:56:46,Tempura,Japanese,3,700.48,2101.44,Cash on Delivery,29,0,Delivered,Valenzuela,4.3
+ORD-00217,CUST-5678,12/20/2024,18:49:59,Ice Cream,Dessert,1,505.07,505.07,PayPal,48,69,Delivered,Dasmariñas Cavite,3.6
+ORD-00218,CUST-8406,3/18/2024,17:47:50,BBQ Chicken Pizza,Pizza,2,146.94,293.88,Debit Card,0,0,Refunded,Pateros,
+ORD-00219,CUST-9882,2/4/2024,02:16:08,Tempura,Japanese,3,700.48,2101.44,GCash,0,0,Pending,Caloocan,
+ORD-00220,CUST-9335,11/26/2024,15:16:10,Spaghetti Carbonara,Pasta,2,248.35,496.7,Debit Card,0,39,Refunded,Mandaluyong,
+ORD-00221,CUST-1430,3/19/2024,01:16:22,Veggie Pizza,Pizza,2,404.88,809.76,GCash,0,49,Refunded,Imus Cavite,
+ORD-00222,CUST-3126,8/10/2024,06:00:43,Tom Yum Soup,Thai,4,199.72,798.88,Cash on Delivery,0,59,Refunded,Quezon City,
+ORD-00223,CUST-8842,1/26/2024,12:49:00,Ramen,Japanese,4,85,340,Cash on Delivery,0,69,Pending,San Juan,
+ORD-00224,CUST-8372,10/25/2024,17:07:59,Quesadilla,Mexican,5,151.41,757.05,PayMaya,31,39,Delivered,Bacoor Cavite,4.1
+ORD-00225,CUST-3981,5/13/2024,19:06:37,Veggie Pizza,Pizza,5,404.88,2024.4,Debit Card,0,59,Pending,San Juan,
+ORD-00226,CUST-5982,7/14/2024,07:01:48,Chicken Wings,Fast Food,1,251.87,251.87,Debit Card,0,29,Cancelled,Marikina City,
+ORD-00227,CUST-2292,5/5/2024,07:24:58,Pesto Pasta,Pasta,3,580.41,1741.23,GCash,0,39,Cancelled,Las Piñas,
+ORD-00228,CUST-9234,9/3/2024,15:09:39,Ice Cream,Dessert,3,505.07,1515.21,PayPal,53,59,Delivered,Marikina City,3.8
+ORD-00229,CUST-1464,8/17/2024,20:03:16,Iced Tea,Beverage,2,556.26,1112.52,Credit Card,58,59,Delivered,BGC Taguig,2.6
+ORD-00230,CUST-7825,9/6/2024,02:46:55,Coffee,Beverage,3,718.64,2155.92,Cash on Delivery,0,29,Pending,Makati City,
+ORD-00231,CUST-8912,7/12/2024,10:03:04,Cheesecake,Dessert,3,371.47,1114.41,Debit Card,0,39,Pending,Valenzuela,
+ORD-00232,CUST-3589,4/25/2024,12:17:04,Shrimp Scampi,Seafood,1,544.87,544.87,PayMaya,0,0,Pending,San Juan,
+ORD-00233,CUST-6231,7/7/2024,01:32:51,Shrimp Scampi,Seafood,2,544.87,1089.74,PayPal,33,39,Delivered,Navotas,4.7
+ORD-00234,CUST-2739,6/3/2024,20:18:29,Veggie Pizza,Pizza,3,404.88,1214.64,GCash,0,59,Cancelled,Paranaque,
+ORD-00235,CUST-5754,6/30/2024,03:50:22,BBQ Chicken Pizza,Pizza,3,146.94,440.82,PayMaya,46,29,Delivered,Cainta Rizal,2.7
+ORD-00236,CUST-6123,6/11/2024,09:17:53,Caesar Salad,Salad,2,499.6,999.2,Debit Card,0,39,Refunded,Marikina City,
+ORD-00237,CUST-7442,7/12/2024,12:10:17,Grilled Chicken,Grill,4,492.9,1971.6,Cash on Delivery,54,49,Delivered,Pateros,2.6
+ORD-00238,CUST-8710,4/3/2024,11:45:12,Fettuccine Alfredo,Pasta,5,233.1,1165.5,GCash,21,0,Delivered,Imus Cavite,3.2
+ORD-00239,CUST-7606,1/4/2024,04:13:08,Margherita Pizza,Pizza,4,766.98,3067.92,GCash,48,69,Delivered,BGC Taguig,3.4
+ORD-00240,CUST-6939,6/4/2024,13:41:28,Chicken Wings,Fast Food,5,251.87,1259.35,Cash on Delivery,0,29,Cancelled,Caloocan,
+ORD-00241,CUST-2946,1/29/2024,13:21:56,Tacos,Mexican,5,817.05,4085.25,Debit Card,85,39,Delivered,Mandaluyong,4.6
+ORD-00242,CUST-3363,6/1/2024,23:26:55,Tom Yum Soup,Thai,3,199.72,599.16,Debit Card,0,39,Cancelled,Cainta Rizal,
+ORD-00243,CUST-6456,7/16/2024,17:21:56,Burrito,Mexican,5,339.18,1695.9,PayMaya,20,0,Delivered,Bacoor Cavite,2.8
+ORD-00244,CUST-6373,6/26/2024,11:26:31,Hawaiian Pizza,Pizza,5,102.94,514.7,Cash on Delivery,0,29,Cancelled,Malabon,
+ORD-00245,CUST-6511,3/4/2024,02:37:43,Burrito,Mexican,5,339.18,1695.9,Cash on Delivery,0,39,Pending,Bacoor Cavite,
+ORD-00246,CUST-2795,7/25/2024,17:46:00,BBQ Ribs,Grill,5,641.89,3209.45,PayMaya,75,0,Delivered,Antipolo Rizal,3.4
+ORD-00247,CUST-4728,4/29/2024,11:45:54,Fries,Fast Food,5,99.26,496.3,PayPal,48,69,Delivered,BGC Taguig,4.5
+ORD-00248,CUST-7229,8/14/2024,14:49:52,Steak,Grill,2,701.49,1402.98,Debit Card,0,69,Cancelled,Paranaque,
+ORD-00249,CUST-3481,1/13/2024,06:15:30,Coffee,Beverage,1,718.64,718.64,PayMaya,17,49,Delivered,Las Piñas,3.3
+ORD-00250,CUST-4397,6/8/2024,08:59:40,Grilled Chicken,Grill,5,492.9,2464.5,Cash on Delivery,22,69,Delivered,Malabon,2.8
+ORD-00251,CUST-9734,9/14/2024,04:24:04,Steak,Grill,5,701.49,3507.45,GCash,55,29,Delivered,Imus Cavite,3.6
+ORD-00252,CUST-5890,5/17/2024,14:11:38,Greek Salad,Salad,5,249.74,1248.7,Debit Card,39,29,Delivered,Caloocan,3.2
+ORD-00253,CUST-9011,10/26/2024,11:51:54,Sushi Roll,Japanese,2,703.26,1406.52,GCash,0,69,Pending,Dasmariñas Cavite,
+ORD-00254,CUST-7220,5/15/2024,11:04:52,Ice Cream,Dessert,3,505.07,1515.21,PayMaya,30,59,Delivered,Navotas,4.2
+ORD-00255,CUST-8247,10/27/2024,05:28:54,Hawaiian Pizza,Pizza,3,102.94,308.82,PayPal,51,69,Delivered,Muntinlupa,2.7
+ORD-00256,CUST-5450,10/17/2024,05:41:58,Steak,Grill,2,701.49,1402.98,Debit Card,83,39,Delivered,Mandaluyong,4.8
+ORD-00257,CUST-4697,8/27/2024,02:31:33,Iced Tea,Beverage,2,556.26,1112.52,PayPal,21,69,Delivered,Paranaque,4.8
+ORD-00258,CUST-3252,1/21/2024,09:15:09,Margherita Pizza,Pizza,4,766.98,3067.92,Credit Card,75,0,Delivered,Imus Cavite,4.2
+ORD-00259,CUST-8822,12/26/2024,19:50:12,Spaghetti Carbonara,Pasta,4,248.35,993.4,PayPal,0,49,Pending,Las Piñas,
+ORD-00260,CUST-4804,10/20/2024,13:36:06,Sushi Roll,Japanese,3,703.26,2109.78,Cash on Delivery,22,0,Delivered,BGC Taguig,4.1
+ORD-00261,CUST-1595,12/20/2024,15:55:04,Lasagna,Pasta,4,469.12,1876.48,PayMaya,0,29,Refunded,Dasmariñas Cavite,
+ORD-00262,CUST-6489,3/13/2024,08:33:00,Sushi Roll,Japanese,1,703.26,703.26,GCash,53,59,Delivered,Pateros,4
+ORD-00263,CUST-4159,9/6/2024,01:27:53,Cheesecake,Dessert,5,371.47,1857.35,Credit Card,32,59,Delivered,Malabon,3.7
+ORD-00264,CUST-1230,3/4/2024,02:33:22,Shrimp Scampi,Seafood,3,544.87,1634.61,PayPal,0,29,Pending,Malabon,
+ORD-00265,CUST-3875,11/3/2024,02:29:19,Sushi Roll,Japanese,5,703.26,3516.3,Cash on Delivery,0,29,Pending,Valenzuela,
+ORD-00266,CUST-4027,11/17/2024,04:06:13,Grilled Salmon,Seafood,5,154.47,772.35,Debit Card,26,49,Delivered,Dasmariñas Cavite,4.2
+ORD-00267,CUST-5374,5/5/2024,16:11:10,Caesar Salad,Salad,1,499.6,499.6,GCash,64,29,Delivered,Caloocan,3.6
+ORD-00268,CUST-2936,8/14/2024,04:55:39,Coffee,Beverage,1,718.64,718.64,PayMaya,61,69,Delivered,Caloocan,3.1
+ORD-00269,CUST-2923,3/3/2024,00:40:07,Burrito,Mexican,5,339.18,1695.9,PayPal,0,39,Pending,Caloocan,
+ORD-00270,CUST-7121,5/22/2024,17:45:26,Lemonade,Beverage,2,524.56,1049.12,PayMaya,32,49,Delivered,Imus Cavite,2.9
+ORD-00271,CUST-4578,12/20/2024,11:53:01,Steak,Grill,5,701.49,3507.45,Debit Card,0,69,Refunded,Cainta Rizal,
+ORD-00272,CUST-2838,12/5/2024,02:12:30,Pepperoni Pizza,Pizza,5,601.06,3005.3,Credit Card,82,69,Delivered,Imus Cavite,3.4
+ORD-00273,CUST-3455,12/16/2024,15:31:39,Grilled Chicken,Grill,2,492.9,985.8,Debit Card,0,59,Cancelled,Malabon,
+ORD-00274,CUST-2489,11/27/2024,20:23:12,Chocolate Cake,Dessert,4,829.3,3317.2,Cash on Delivery,41,69,Delivered,Pateros,4
+ORD-00275,CUST-1945,11/10/2024,01:33:23,Chicken Wings,Fast Food,4,251.87,1007.48,Cash on Delivery,80,49,Delivered,Pateros,3.6
+ORD-00276,CUST-2196,9/18/2024,06:38:58,Ramen,Japanese,1,85,85,Credit Card,47,0,Delivered,San Juan,4.4
+ORD-00277,CUST-7698,5/13/2024,19:14:30,Nuggets,Fast Food,5,647.08,3235.4,Debit Card,23,49,Delivered,Pasig City,2.6
+ORD-00278,CUST-9835,10/24/2024,10:01:52,Quesadilla,Mexican,3,151.41,454.23,Debit Card,72,49,Delivered,Navotas,3.4
+ORD-00279,CUST-4648,2/16/2024,01:44:28,Lasagna,Pasta,5,469.12,2345.6,Credit Card,82,29,Delivered,Makati City,4.3
+ORD-00280,CUST-5055,4/25/2024,20:56:40,Shrimp Scampi,Seafood,5,544.87,2724.35,PayMaya,83,49,Delivered,Navotas,4.6
+ORD-00281,CUST-1527,3/1/2024,05:50:09,Cobb Salad,Salad,2,533.73,1067.46,PayPal,0,0,Pending,San Juan,
+ORD-00282,CUST-8314,8/26/2024,19:29:58,Fries,Fast Food,2,99.26,198.52,Cash on Delivery,23,0,Delivered,BGC Taguig,4
+ORD-00283,CUST-1924,4/5/2024,01:05:15,Hotdog,Fast Food,4,291.77,1167.08,Debit Card,44,59,Delivered,Bacoor Cavite,3
+ORD-00284,CUST-6253,4/22/2024,08:07:50,Pesto Pasta,Pasta,5,580.41,2902.05,Debit Card,88,59,Delivered,Caloocan,4.4
+ORD-00285,CUST-3869,12/6/2024,07:19:10,Hawaiian Pizza,Pizza,5,102.94,514.7,PayPal,67,39,Delivered,San Juan,3.2
+ORD-00286,CUST-7821,8/3/2024,20:54:13,BBQ Ribs,Grill,1,641.89,641.89,PayMaya,63,59,Delivered,Pasig City,3.3
+ORD-00287,CUST-8758,4/26/2024,11:09:48,Tacos,Mexican,2,817.05,1634.1,Debit Card,0,59,Refunded,Paranaque,
+ORD-00288,CUST-9683,4/26/2024,19:03:59,Hawaiian Pizza,Pizza,4,102.94,411.76,Debit Card,86,49,Delivered,Valenzuela,4.9
+ORD-00289,CUST-2514,4/4/2024,07:36:19,Greek Salad,Salad,2,249.74,499.48,Cash on Delivery,25,49,Delivered,Las Piñas,4.6
+ORD-00290,CUST-1647,1/21/2024,00:21:22,Cobb Salad,Salad,4,533.73,2134.92,Credit Card,0,59,Pending,Las Piñas,
+ORD-00291,CUST-6455,11/8/2024,11:53:14,Iced Tea,Beverage,5,556.26,2781.3,GCash,76,29,Delivered,Makati City,4.7
+ORD-00292,CUST-4974,3/23/2024,06:11:29,Penne Arrabiata,Pasta,1,100.43,100.43,PayPal,0,49,Pending,Cainta Rizal,
+ORD-00293,CUST-7236,9/30/2024,07:35:55,Fettuccine Alfredo,Pasta,4,233.1,932.4,PayMaya,85,39,Delivered,Imus Cavite,4.4
+ORD-00294,CUST-8635,9/8/2024,22:31:16,Green Curry,Thai,3,341.99,1025.97,Credit Card,61,59,Delivered,Dasmariñas Cavite,4.7
+ORD-00295,CUST-4625,10/22/2024,18:53:47,Tempura,Japanese,2,700.48,1400.96,PayPal,55,49,Delivered,Pasig City,2.6
+ORD-00296,CUST-7841,1/7/2024,07:10:49,Greek Salad,Salad,5,249.74,1248.7,GCash,0,59,Cancelled,Pasig City,
+ORD-00297,CUST-6530,3/17/2024,04:38:23,Pad Thai,Thai,2,617.57,1235.14,GCash,87,29,Delivered,Dasmariñas Cavite,3.7
+ORD-00298,CUST-9954,10/8/2024,00:02:55,BBQ Ribs,Grill,4,641.89,2567.56,PayMaya,60,29,Delivered,Marikina City,2.8
+ORD-00299,CUST-2217,12/22/2024,02:07:18,Cheesecake,Dessert,1,371.47,371.47,PayPal,0,0,Cancelled,BGC Taguig,
+ORD-00300,CUST-1149,10/23/2024,20:09:15,Burger,Fast Food,4,572.36,2289.44,Debit Card,44,0,Delivered,Bacoor Cavite,4.3
+ORD-00301,CUST-8916,6/26/2024,02:19:05,Tom Yum Soup,Thai,1,199.72,199.72,PayPal,0,69,Cancelled,Dasmariñas Cavite,
+ORD-00302,CUST-1194,1/7/2024,02:37:50,Burger,Fast Food,5,572.36,2861.8,Credit Card,0,49,Cancelled,Bacoor Cavite,
+ORD-00303,CUST-8054,10/7/2024,11:19:26,Cobb Salad,Salad,5,533.73,2668.65,Debit Card,17,59,Delivered,Mandaluyong,4.5
+ORD-00304,CUST-5135,12/22/2024,12:50:07,Margherita Pizza,Pizza,5,766.98,3834.9,GCash,45,29,Delivered,Muntinlupa,4
+ORD-00305,CUST-4700,11/4/2024,17:20:37,Burrito,Mexican,1,339.18,339.18,GCash,66,49,Delivered,Quezon City,3.9
+ORD-00306,CUST-1919,9/10/2024,21:15:30,Hotdog,Fast Food,1,291.77,291.77,PayPal,63,49,Delivered,Makati City,3.9
+ORD-00307,CUST-2562,9/29/2024,22:59:29,Spaghetti Carbonara,Pasta,1,248.35,248.35,Cash on Delivery,70,69,Delivered,BGC Taguig,4.5
+ORD-00308,CUST-5593,3/30/2024,05:34:44,Fettuccine Alfredo,Pasta,5,233.1,1165.5,Cash on Delivery,49,0,Delivered,Antipolo Rizal,4.8
+ORD-00309,CUST-1256,9/12/2024,14:01:21,Hotdog,Fast Food,2,291.77,583.54,Debit Card,0,39,Refunded,Antipolo Rizal,
+ORD-00310,CUST-7375,2/25/2024,23:57:45,Burrito,Mexican,1,339.18,339.18,PayPal,35,59,Delivered,Imus Cavite,3.1
+ORD-00311,CUST-2284,5/8/2024,19:56:46,Tacos,Mexican,2,817.05,1634.1,Cash on Delivery,0,69,Refunded,Navotas,
+ORD-00312,CUST-7499,1/21/2024,20:29:13,Margherita Pizza,Pizza,4,766.98,3067.92,GCash,24,39,Delivered,Makati City,4
+ORD-00313,CUST-7150,9/3/2024,06:27:15,Cobb Salad,Salad,4,533.73,2134.92,PayMaya,44,39,Delivered,Marikina City,3.9
+ORD-00314,CUST-2344,9/20/2024,23:12:54,Iced Tea,Beverage,4,556.26,2225.04,GCash,52,29,Delivered,Pasig City,4.3
+ORD-00315,CUST-6050,5/27/2024,13:51:23,Hawaiian Pizza,Pizza,4,102.94,411.76,PayMaya,61,0,Delivered,Navotas,2.7
+ORD-00316,CUST-9395,10/22/2024,16:15:49,Cobb Salad,Salad,1,533.73,533.73,PayMaya,26,29,Delivered,Mandaluyong,3.6
+ORD-00317,CUST-6315,1/11/2024,04:46:43,Pepperoni Pizza,Pizza,3,601.06,1803.18,PayMaya,0,0,Cancelled,Makati City,
+ORD-00318,CUST-4977,4/23/2024,08:12:52,Quesadilla,Mexican,4,151.41,605.64,Cash on Delivery,0,0,Refunded,Bacoor Cavite,
+ORD-00319,CUST-3390,3/6/2024,20:37:38,Tacos,Mexican,2,817.05,1634.1,Credit Card,49,39,Delivered,Marikina City,3.2
+ORD-00320,CUST-5040,6/17/2024,19:28:35,Cobb Salad,Salad,4,533.73,2134.92,PayPal,76,0,Delivered,Dasmariñas Cavite,3.4
+ORD-00321,CUST-7483,8/18/2024,14:40:36,Lemonade,Beverage,2,524.56,1049.12,GCash,28,29,Delivered,Cainta Rizal,3.3
+ORD-00322,CUST-3230,5/27/2024,12:49:51,Pad Thai,Thai,4,617.57,2470.28,GCash,70,69,Delivered,Malabon,4.9
+ORD-00323,CUST-5775,8/22/2024,06:20:11,Penne Arrabiata,Pasta,4,100.43,401.72,PayPal,37,49,Delivered,Dasmariñas Cavite,4.9
+ORD-00324,CUST-4273,8/11/2024,15:35:02,Caesar Salad,Salad,3,499.6,1498.8,Cash on Delivery,50,49,Delivered,Imus Cavite,3.4
+ORD-00325,CUST-4434,3/10/2024,21:02:35,Ice Cream,Dessert,1,505.07,505.07,PayMaya,0,49,Pending,Caloocan,
+ORD-00326,CUST-3280,11/18/2024,20:06:28,Nuggets,Fast Food,4,647.08,2588.32,PayPal,0,49,Pending,Caloocan,
+ORD-00327,CUST-7176,4/3/2024,23:48:02,Greek Salad,Salad,2,249.74,499.48,Credit Card,0,49,Pending,Pateros,
+ORD-00328,CUST-7853,8/20/2024,05:08:50,Steak,Grill,5,701.49,3507.45,Cash on Delivery,83,59,Delivered,BGC Taguig,4.8
+ORD-00329,CUST-2392,11/3/2024,02:03:11,Tom Yum Soup,Thai,5,199.72,998.6,Credit Card,0,69,Cancelled,Paranaque,
+ORD-00330,CUST-1725,9/12/2024,09:17:29,Green Curry,Thai,2,341.99,683.98,Cash on Delivery,0,59,Pending,Valenzuela,
+ORD-00331,CUST-9366,10/19/2024,07:30:43,Pad Thai,Thai,4,617.57,2470.28,PayPal,16,0,Delivered,Bacoor Cavite,3.1
+ORD-00332,CUST-9199,8/4/2024,16:52:32,Iced Tea,Beverage,5,556.26,2781.3,Debit Card,72,39,Delivered,Navotas,3.5
+ORD-00333,CUST-3321,1/10/2024,12:56:25,Steak,Grill,1,701.49,701.49,GCash,68,0,Delivered,Caloocan,2.8
+ORD-00334,CUST-6706,5/13/2024,05:36:47,Shrimp Scampi,Seafood,2,544.87,1089.74,PayMaya,0,49,Cancelled,Mandaluyong,
+ORD-00335,CUST-2885,6/19/2024,04:00:09,Fish and Chips,Seafood,3,732.57,2197.71,Credit Card,53,0,Delivered,Malabon,4.5
+ORD-00336,CUST-9454,9/8/2024,15:31:02,Margherita Pizza,Pizza,2,766.98,1533.96,Debit Card,0,29,Pending,Imus Cavite,
+ORD-00337,CUST-4022,3/3/2024,04:34:22,Pad Thai,Thai,5,617.57,3087.85,Debit Card,74,29,Delivered,San Juan,4.5
+ORD-00338,CUST-1072,6/2/2024,15:05:42,Fries,Fast Food,5,99.26,496.3,PayPal,72,59,Delivered,Las Piñas,3.6
+ORD-00339,CUST-9796,3/20/2024,22:03:01,Cobb Salad,Salad,1,533.73,533.73,Debit Card,0,0,Cancelled,Navotas,
+ORD-00340,CUST-9646,5/6/2024,14:23:58,Penne Arrabiata,Pasta,4,100.43,401.72,PayPal,48,69,Delivered,Malabon,4.7
+ORD-00341,CUST-8501,8/19/2024,20:10:17,Tacos,Mexican,5,817.05,4085.25,Cash on Delivery,90,0,Delivered,Marikina City,3.4
+ORD-00342,CUST-3194,11/12/2024,00:35:24,Ramen,Japanese,5,85,425,GCash,0,0,Cancelled,Mandaluyong,
+ORD-00343,CUST-7364,4/2/2024,15:39:32,Ramen,Japanese,1,85,85,PayMaya,62,69,Delivered,Cainta Rizal,2.9
+ORD-00344,CUST-3838,2/23/2024,13:00:58,Coffee,Beverage,4,718.64,2874.56,Cash on Delivery,38,49,Delivered,Marikina City,4.1
+ORD-00345,CUST-6882,7/9/2024,03:47:40,Sushi Roll,Japanese,2,703.26,1406.52,Credit Card,55,49,Delivered,Dasmariñas Cavite,4
+ORD-00346,CUST-9109,2/23/2024,00:35:44,Penne Arrabiata,Pasta,4,100.43,401.72,PayMaya,0,59,Cancelled,Dasmariñas Cavite,
+ORD-00347,CUST-4613,6/10/2024,09:57:23,Fish and Chips,Seafood,4,732.57,2930.28,GCash,25,59,Delivered,BGC Taguig,2.6
+ORD-00348,CUST-9115,4/16/2024,17:48:53,Pesto Pasta,Pasta,5,580.41,2902.05,Cash on Delivery,36,49,Delivered,Bacoor Cavite,3.9
+ORD-00349,CUST-1681,2/13/2024,23:12:10,Coffee,Beverage,1,718.64,718.64,PayPal,84,39,Delivered,Pateros,3.9
+ORD-00350,CUST-1528,7/31/2024,04:22:53,Fettuccine Alfredo,Pasta,4,233.1,932.4,PayMaya,46,39,Delivered,Muntinlupa,4.7
+ORD-00351,CUST-4882,5/15/2024,08:58:22,Pepperoni Pizza,Pizza,4,601.06,2404.24,Debit Card,0,0,Refunded,Antipolo Rizal,
+ORD-00352,CUST-3719,9/24/2024,15:11:26,Green Curry,Thai,5,341.99,1709.95,Cash on Delivery,0,49,Pending,Pasig City,
+ORD-00353,CUST-6747,10/31/2024,19:19:32,Fettuccine Alfredo,Pasta,2,233.1,466.2,Cash on Delivery,0,0,Refunded,Muntinlupa,
+ORD-00354,CUST-9428,8/19/2024,19:07:00,Cheesecake,Dessert,2,371.47,742.94,PayPal,52,39,Delivered,Mandaluyong,3.9
+ORD-00355,CUST-5090,2/22/2024,15:46:48,Quesadilla,Mexican,1,151.41,151.41,Debit Card,31,69,Delivered,Malabon,4.7
+ORD-00356,CUST-7786,11/17/2024,18:00:36,Caesar Salad,Salad,4,499.6,1998.4,PayMaya,33,59,Delivered,Pateros,4.1
+ORD-00357,CUST-5558,1/30/2024,07:51:45,Pepperoni Pizza,Pizza,4,601.06,2404.24,PayPal,0,69,Cancelled,Navotas,
+ORD-00358,CUST-2526,6/25/2024,14:04:14,BBQ Ribs,Grill,3,641.89,1925.67,PayPal,0,0,Cancelled,Pateros,
+ORD-00359,CUST-7516,9/3/2024,13:08:33,Green Curry,Thai,1,341.99,341.99,Debit Card,0,59,Refunded,San Juan,
+ORD-00360,CUST-3139,11/16/2024,08:08:14,Fettuccine Alfredo,Pasta,4,233.1,932.4,Cash on Delivery,56,39,Delivered,Dasmariñas Cavite,3.3
+ORD-00361,CUST-8529,11/2/2024,03:31:21,Pad Thai,Thai,1,617.57,617.57,Credit Card,27,69,Delivered,Mandaluyong,4.5
+ORD-00362,CUST-3161,12/26/2024,22:56:32,Spaghetti Carbonara,Pasta,4,248.35,993.4,PayPal,15,49,Delivered,Caloocan,3
+ORD-00363,CUST-5102,3/2/2024,17:46:38,Cobb Salad,Salad,1,533.73,533.73,Credit Card,0,39,Pending,Navotas,
+ORD-00364,CUST-4836,9/15/2024,01:40:15,Spaghetti Carbonara,Pasta,1,248.35,248.35,PayMaya,54,69,Delivered,Quezon City,4.2
+ORD-00365,CUST-4705,9/30/2024,06:56:28,Margherita Pizza,Pizza,1,766.98,766.98,Cash on Delivery,76,0,Delivered,Pateros,2.8
+ORD-00366,CUST-7919,1/4/2024,14:33:38,Burger,Fast Food,3,572.36,1717.08,PayPal,0,0,Refunded,Pasig City,
+ORD-00367,CUST-2690,7/4/2024,12:29:20,Nuggets,Fast Food,2,647.08,1294.16,GCash,26,69,Delivered,Navotas,4.5
+ORD-00368,CUST-3340,12/8/2024,03:24:45,Ramen,Japanese,2,85,170,Credit Card,32,69,Delivered,Bacoor Cavite,5
+ORD-00369,CUST-8210,8/6/2024,18:15:16,Burger,Fast Food,5,572.36,2861.8,GCash,0,29,Pending,Las Piñas,
+ORD-00370,CUST-8248,8/31/2024,22:07:48,Hawaiian Pizza,Pizza,4,102.94,411.76,Debit Card,0,69,Cancelled,Quezon City,
+ORD-00371,CUST-7291,12/14/2024,04:51:07,Margherita Pizza,Pizza,2,766.98,1533.96,GCash,0,0,Refunded,San Juan,
+ORD-00372,CUST-5668,5/2/2024,03:23:11,Veggie Pizza,Pizza,2,404.88,809.76,PayPal,25,29,Delivered,Makati City,3.9
+ORD-00373,CUST-9348,11/25/2024,06:55:37,Ramen,Japanese,2,85,170,Debit Card,0,59,Cancelled,Valenzuela,
+ORD-00374,CUST-2163,4/24/2024,18:39:05,Chicken Wings,Fast Food,2,251.87,503.74,Cash on Delivery,64,0,Delivered,Makati City,3.1
+ORD-00375,CUST-3830,5/20/2024,05:40:45,Tempura,Japanese,2,700.48,1400.96,PayMaya,87,49,Delivered,Quezon City,3.4
+ORD-00376,CUST-1990,1/7/2024,11:33:23,Iced Tea,Beverage,1,556.26,556.26,PayMaya,48,29,Delivered,Bacoor Cavite,2.6
+ORD-00377,CUST-9808,4/21/2024,06:15:35,Grilled Chicken,Grill,4,492.9,1971.6,Cash on Delivery,66,0,Delivered,Pasig City,4.1
+ORD-00378,CUST-3545,4/17/2024,18:11:12,Pepperoni Pizza,Pizza,3,601.06,1803.18,Cash on Delivery,80,29,Delivered,Malabon,4.9
+ORD-00379,CUST-4909,5/31/2024,17:52:53,Iced Tea,Beverage,1,556.26,556.26,Credit Card,70,69,Delivered,Paranaque,4.9
+ORD-00380,CUST-3877,2/3/2024,11:33:41,Grilled Salmon,Seafood,1,154.47,154.47,Credit Card,22,39,Delivered,Makati City,4.2
+ORD-00381,CUST-5247,10/1/2024,22:06:42,Veggie Pizza,Pizza,1,404.88,404.88,Debit Card,78,39,Delivered,Navotas,3.8
+ORD-00382,CUST-6488,2/19/2024,07:04:44,Cobb Salad,Salad,1,533.73,533.73,PayMaya,0,0,Refunded,Muntinlupa,
+ORD-00383,CUST-2262,7/22/2024,10:40:30,Nuggets,Fast Food,3,647.08,1941.24,PayMaya,0,59,Pending,Pateros,
+ORD-00384,CUST-5179,7/17/2024,08:49:55,Tom Yum Soup,Thai,1,199.72,199.72,Credit Card,87,29,Delivered,Antipolo Rizal,3.4
+ORD-00385,CUST-1042,9/18/2024,19:15:28,BBQ Chicken Pizza,Pizza,2,146.94,293.88,Credit Card,0,59,Pending,Makati City,
+ORD-00386,CUST-1579,4/4/2024,23:23:05,Hotdog,Fast Food,4,291.77,1167.08,Cash on Delivery,64,29,Delivered,San Juan,2.9
+ORD-00387,CUST-7108,3/28/2024,04:38:03,Tempura,Japanese,2,700.48,1400.96,Credit Card,55,39,Delivered,Bacoor Cavite,4.6
+ORD-00388,CUST-2129,9/18/2024,11:51:01,Chicken Wings,Fast Food,2,251.87,503.74,PayMaya,81,0,Delivered,Caloocan,4.9
+ORD-00389,CUST-4287,10/27/2024,09:47:55,Ramen,Japanese,3,85,255,GCash,85,49,Delivered,Antipolo Rizal,2.5
+ORD-00390,CUST-9083,10/31/2024,16:08:14,Ramen,Japanese,5,85,425,Debit Card,74,39,Delivered,Imus Cavite,4
+ORD-00391,CUST-6675,10/22/2024,08:12:28,Caesar Salad,Salad,2,499.6,999.2,PayPal,67,0,Delivered,Makati City,3.1
+ORD-00392,CUST-6038,5/10/2024,02:35:17,Burger,Fast Food,4,572.36,2289.44,Credit Card,0,69,Refunded,Las Piñas,
+ORD-00393,CUST-2524,7/24/2024,18:13:44,Caesar Salad,Salad,4,499.6,1998.4,Credit Card,22,29,Delivered,Paranaque,4.3
+ORD-00394,CUST-8511,12/14/2024,11:19:31,Chocolate Cake,Dessert,4,829.3,3317.2,PayPal,0,39,Pending,Quezon City,
+ORD-00395,CUST-2020,8/13/2024,13:10:28,Margherita Pizza,Pizza,5,766.98,3834.9,PayMaya,65,0,Delivered,Pasig City,4
+ORD-00396,CUST-7438,4/1/2024,22:52:21,Sushi Roll,Japanese,3,703.26,2109.78,PayPal,0,39,Refunded,Malabon,
+ORD-00397,CUST-2785,5/3/2024,12:30:46,Fish and Chips,Seafood,3,732.57,2197.71,Debit Card,24,29,Delivered,Mandaluyong,2.8
+ORD-00398,CUST-4401,3/4/2024,20:05:09,Fish and Chips,Seafood,4,732.57,2930.28,PayMaya,67,0,Delivered,Caloocan,3.8
+ORD-00399,CUST-1660,6/28/2024,22:42:11,Greek Salad,Salad,1,249.74,249.74,Debit Card,35,69,Delivered,Malabon,3.3
+ORD-00400,CUST-5896,2/27/2024,14:28:40,Pepperoni Pizza,Pizza,2,601.06,1202.12,GCash,65,59,Delivered,Marikina City,2.6
+ORD-00401,CUST-5093,1/13/2024,01:42:21,Burrito,Mexican,4,339.18,1356.72,Credit Card,0,69,Cancelled,Pateros,
+ORD-00402,CUST-7563,2/9/2024,13:50:43,Veggie Pizza,Pizza,1,404.88,404.88,GCash,22,29,Delivered,Quezon City,2.8
+ORD-00403,CUST-1357,8/14/2024,03:39:04,Iced Tea,Beverage,3,556.26,1668.78,Credit Card,0,0,Refunded,Las Piñas,
+ORD-00404,CUST-8552,12/16/2024,11:52:23,Fish and Chips,Seafood,2,732.57,1465.14,Credit Card,57,0,Delivered,Marikina City,2.6
+ORD-00405,CUST-7471,12/24/2024,21:31:55,Coffee,Beverage,4,718.64,2874.56,PayMaya,0,69,Refunded,Makati City,
+ORD-00406,CUST-8307,5/28/2024,15:17:48,Grilled Salmon,Seafood,2,154.47,308.94,Debit Card,42,29,Delivered,BGC Taguig,3.2
+ORD-00407,CUST-8848,8/26/2024,11:53:17,Lemonade,Beverage,5,524.56,2622.8,Credit Card,52,49,Delivered,Quezon City,3.5
+ORD-00408,CUST-9614,4/18/2024,15:42:04,Tacos,Mexican,2,817.05,1634.1,Debit Card,40,69,Delivered,Imus Cavite,4.7
+ORD-00409,CUST-6883,11/4/2024,16:30:14,Fries,Fast Food,4,99.26,397.04,PayMaya,0,69,Refunded,Imus Cavite,
+ORD-00410,CUST-6269,10/30/2024,11:30:11,BBQ Ribs,Grill,3,641.89,1925.67,PayMaya,0,59,Cancelled,Muntinlupa,
+ORD-00411,CUST-1480,3/10/2024,20:00:19,Fries,Fast Food,3,99.26,297.78,GCash,0,29,Cancelled,BGC Taguig,
+ORD-00412,CUST-2640,11/10/2024,01:12:01,Steak,Grill,5,701.49,3507.45,Debit Card,89,29,Delivered,Paranaque,4.9
+ORD-00413,CUST-7363,4/13/2024,12:12:42,Cheesecake,Dessert,1,371.47,371.47,GCash,0,29,Refunded,Marikina City,
+ORD-00414,CUST-6761,3/9/2024,09:22:27,Caesar Salad,Salad,5,499.6,2498,Cash on Delivery,60,59,Delivered,Antipolo Rizal,2.6
+ORD-00415,CUST-9882,2/25/2024,04:29:21,Coffee,Beverage,2,718.64,1437.28,GCash,0,49,Refunded,Marikina City,
+ORD-00416,CUST-9625,7/9/2024,11:11:55,Hotdog,Fast Food,1,291.77,291.77,PayMaya,44,59,Delivered,Makati City,3
+ORD-00417,CUST-6582,5/8/2024,19:59:05,Lemonade,Beverage,2,524.56,1049.12,PayPal,0,29,Refunded,Marikina City,
+ORD-00418,CUST-3320,12/22/2024,19:39:27,Tempura,Japanese,1,700.48,700.48,Credit Card,33,59,Delivered,Bacoor Cavite,4.3
+ORD-00419,CUST-5944,11/30/2024,06:01:15,Tom Yum Soup,Thai,1,199.72,199.72,GCash,65,59,Delivered,Pasig City,2.8
+ORD-00420,CUST-3854,3/2/2024,04:02:33,Grilled Salmon,Seafood,4,154.47,617.88,PayPal,0,39,Pending,Imus Cavite,
+ORD-00421,CUST-5825,9/26/2024,08:27:05,Lemonade,Beverage,3,524.56,1573.68,Debit Card,90,29,Delivered,Marikina City,3.4
+ORD-00422,CUST-6213,10/10/2024,01:11:48,Burger,Fast Food,5,572.36,2861.8,Cash on Delivery,87,0,Delivered,Paranaque,3
+ORD-00423,CUST-4899,9/5/2024,09:56:24,Coffee,Beverage,1,718.64,718.64,GCash,33,39,Delivered,Malabon,4.4
+ORD-00424,CUST-2110,3/6/2024,04:49:26,Pepperoni Pizza,Pizza,3,601.06,1803.18,GCash,16,39,Delivered,Muntinlupa,3
+ORD-00425,CUST-3725,11/1/2024,15:33:29,Margherita Pizza,Pizza,1,766.98,766.98,PayMaya,64,49,Delivered,Dasmariñas Cavite,4.3
+ORD-00426,CUST-2661,12/8/2024,10:41:53,Tacos,Mexican,3,817.05,2451.15,PayMaya,0,49,Cancelled,Antipolo Rizal,
+ORD-00427,CUST-6221,9/9/2024,19:28:33,Pesto Pasta,Pasta,2,580.41,1160.82,GCash,24,0,Delivered,Mandaluyong,3.2
+ORD-00428,CUST-2525,1/29/2024,19:35:52,Pad Thai,Thai,2,617.57,1235.14,GCash,35,69,Delivered,Cainta Rizal,2.7
+ORD-00429,CUST-3573,8/26/2024,07:35:00,Steak,Grill,1,701.49,701.49,Credit Card,36,59,Delivered,Mandaluyong,4.7
+ORD-00430,CUST-9849,5/8/2024,14:01:30,Fettuccine Alfredo,Pasta,2,233.1,466.2,GCash,85,69,Delivered,Caloocan,4.8
+ORD-00431,CUST-9043,4/25/2024,11:58:29,Caesar Salad,Salad,1,499.6,499.6,Debit Card,65,59,Delivered,BGC Taguig,3.9
+ORD-00432,CUST-8869,5/20/2024,03:10:09,Burger,Fast Food,4,572.36,2289.44,Debit Card,52,69,Delivered,Mandaluyong,4.1
+ORD-00433,CUST-2342,1/10/2024,23:52:26,Fettuccine Alfredo,Pasta,2,233.1,466.2,PayMaya,0,39,Pending,Mandaluyong,
+ORD-00434,CUST-7349,4/29/2024,18:03:43,Burrito,Mexican,4,339.18,1356.72,Debit Card,48,0,Delivered,Navotas,4.1
+ORD-00435,CUST-8619,12/9/2024,21:23:24,Tacos,Mexican,3,817.05,2451.15,GCash,72,0,Delivered,Paranaque,3.2
+ORD-00436,CUST-2404,11/21/2024,02:08:22,Cobb Salad,Salad,5,533.73,2668.65,PayPal,34,69,Delivered,Navotas,4.2
+ORD-00437,CUST-4727,11/9/2024,20:47:06,Cheesecake,Dessert,4,371.47,1485.88,Cash on Delivery,0,59,Refunded,BGC Taguig,
+ORD-00438,CUST-8779,11/22/2024,12:47:51,Tacos,Mexican,5,817.05,4085.25,Cash on Delivery,83,69,Delivered,Paranaque,4.7
+ORD-00439,CUST-9467,7/3/2024,23:05:10,Ramen,Japanese,1,85,85,Cash on Delivery,19,59,Delivered,Cainta Rizal,3.9
+ORD-00440,CUST-3067,2/27/2024,06:18:42,BBQ Chicken Pizza,Pizza,4,146.94,587.76,Credit Card,36,29,Delivered,San Juan,4.5
+ORD-00441,CUST-3422,1/31/2024,10:26:51,Grilled Salmon,Seafood,2,154.47,308.94,Cash on Delivery,0,69,Refunded,Muntinlupa,
+ORD-00442,CUST-5525,5/4/2024,04:16:52,Nuggets,Fast Food,1,647.08,647.08,Cash on Delivery,86,49,Delivered,Pateros,3.9
+ORD-00443,CUST-7874,12/22/2024,04:34:06,Burger,Fast Food,5,572.36,2861.8,Credit Card,0,59,Cancelled,San Juan,
+ORD-00444,CUST-2641,2/28/2024,02:46:03,Hawaiian Pizza,Pizza,5,102.94,514.7,Credit Card,0,59,Cancelled,Antipolo Rizal,
+ORD-00445,CUST-6633,10/29/2024,17:52:59,Margherita Pizza,Pizza,3,766.98,2300.94,PayMaya,0,59,Refunded,Muntinlupa,
+ORD-00446,CUST-1613,5/28/2024,18:13:26,BBQ Ribs,Grill,5,641.89,3209.45,Debit Card,0,49,Cancelled,Muntinlupa,
+ORD-00447,CUST-7581,6/5/2024,11:59:22,Hawaiian Pizza,Pizza,5,102.94,514.7,Credit Card,0,69,Cancelled,Valenzuela,
+ORD-00448,CUST-1331,12/11/2024,11:25:57,Pad Thai,Thai,2,617.57,1235.14,GCash,75,39,Delivered,Caloocan,4.7
+ORD-00449,CUST-2609,4/30/2024,18:15:27,Cobb Salad,Salad,4,533.73,2134.92,Debit Card,0,69,Refunded,Pasig City,
+ORD-00450,CUST-4079,4/26/2024,16:40:50,Fish and Chips,Seafood,3,732.57,2197.71,PayMaya,68,59,Delivered,Las Piñas,4.1
+ORD-00451,CUST-7126,12/20/2024,17:48:38,Quesadilla,Mexican,4,151.41,605.64,Credit Card,0,59,Refunded,Bacoor Cavite,
+ORD-00452,CUST-9589,11/3/2024,09:13:30,Spaghetti Carbonara,Pasta,1,248.35,248.35,Cash on Delivery,79,49,Delivered,Makati City,2.8
+ORD-00453,CUST-5087,3/8/2024,11:20:58,Penne Arrabiata,Pasta,2,100.43,200.86,Credit Card,0,0,Refunded,Pateros,
+ORD-00454,CUST-3029,1/20/2024,15:14:47,Tom Yum Soup,Thai,2,199.72,399.44,PayPal,62,49,Delivered,Makati City,3.8
+ORD-00455,CUST-3909,4/3/2024,23:01:35,Tom Yum Soup,Thai,4,199.72,798.88,PayMaya,0,49,Cancelled,Antipolo Rizal,
+ORD-00456,CUST-2480,8/2/2024,02:48:09,Green Curry,Thai,3,341.99,1025.97,GCash,48,69,Delivered,Makati City,4.6
+ORD-00457,CUST-4511,5/30/2024,03:03:11,Chicken Wings,Fast Food,2,251.87,503.74,Debit Card,0,59,Refunded,Paranaque,
+ORD-00458,CUST-9409,9/20/2024,04:34:39,Fettuccine Alfredo,Pasta,3,233.1,699.3,Credit Card,0,49,Pending,Makati City,
+ORD-00459,CUST-4666,7/3/2024,02:54:22,Veggie Pizza,Pizza,2,404.88,809.76,GCash,0,0,Cancelled,Cainta Rizal,
+ORD-00460,CUST-4575,11/8/2024,15:56:28,Ramen,Japanese,3,85,255,PayMaya,63,39,Delivered,Caloocan,3.6
+ORD-00461,CUST-7131,9/19/2024,23:55:32,Chocolate Cake,Dessert,5,829.3,4146.5,Cash on Delivery,89,0,Delivered,Cainta Rizal,2.5
+ORD-00462,CUST-8892,8/24/2024,12:45:30,Sushi Roll,Japanese,3,703.26,2109.78,Credit Card,0,0,Pending,Malabon,
+ORD-00463,CUST-4937,4/17/2024,09:00:38,Tempura,Japanese,3,700.48,2101.44,Credit Card,53,29,Delivered,Cainta Rizal,2.9
+ORD-00464,CUST-9148,6/5/2024,22:28:13,Tempura,Japanese,2,700.48,1400.96,GCash,0,0,Pending,Muntinlupa,
+ORD-00465,CUST-4111,12/18/2024,05:01:42,Quesadilla,Mexican,4,151.41,605.64,GCash,19,59,Delivered,Paranaque,4.3
+ORD-00466,CUST-9311,9/23/2024,12:56:54,Cheesecake,Dessert,4,371.47,1485.88,GCash,0,39,Pending,Marikina City,
+ORD-00467,CUST-5237,11/22/2024,11:19:13,Ice Cream,Dessert,2,505.07,1010.14,PayPal,27,49,Delivered,Imus Cavite,2.8
+ORD-00468,CUST-4641,10/23/2024,06:54:47,Lasagna,Pasta,3,469.12,1407.36,GCash,0,0,Pending,Paranaque,
+ORD-00469,CUST-7089,10/16/2024,00:32:21,Ramen,Japanese,4,85,340,GCash,0,39,Refunded,Antipolo Rizal,
+ORD-00470,CUST-2166,4/24/2024,04:45:18,Shrimp Scampi,Seafood,1,544.87,544.87,PayMaya,21,69,Delivered,Las Piñas,4
+ORD-00471,CUST-7768,7/13/2024,08:47:14,BBQ Chicken Pizza,Pizza,4,146.94,587.76,Credit Card,0,39,Cancelled,Pasig City,
+ORD-00472,CUST-3954,2/23/2024,08:20:13,Penne Arrabiata,Pasta,3,100.43,301.29,Credit Card,87,49,Delivered,Dasmariñas Cavite,2.9
+ORD-00473,CUST-1077,5/9/2024,04:19:52,Lasagna,Pasta,3,469.12,1407.36,PayMaya,0,0,Pending,Muntinlupa,
+ORD-00474,CUST-9021,3/22/2024,07:35:06,Spaghetti Carbonara,Pasta,5,248.35,1241.75,Credit Card,0,29,Refunded,Pasig City,
+ORD-00475,CUST-1618,8/26/2024,15:21:58,Grilled Salmon,Seafood,4,154.47,617.88,Cash on Delivery,69,49,Delivered,Las Piñas,3.5
+ORD-00476,CUST-1067,10/10/2024,18:14:10,Tom Yum Soup,Thai,1,199.72,199.72,PayPal,82,29,Delivered,Paranaque,2.5
+ORD-00477,CUST-6015,3/28/2024,20:56:57,Green Curry,Thai,3,341.99,1025.97,Debit Card,28,49,Delivered,Quezon City,3.8
+ORD-00478,CUST-9587,11/15/2024,22:46:51,Hotdog,Fast Food,3,291.77,875.31,GCash,73,69,Delivered,San Juan,3.8
+ORD-00479,CUST-7609,12/10/2024,20:31:04,Veggie Pizza,Pizza,3,404.88,1214.64,Credit Card,60,29,Delivered,Paranaque,2.9
+ORD-00480,CUST-9267,3/28/2024,02:49:35,Veggie Pizza,Pizza,2,404.88,809.76,Debit Card,0,0,Pending,Mandaluyong,
+ORD-00481,CUST-9761,5/22/2024,08:52:47,Hotdog,Fast Food,4,291.77,1167.08,Cash on Delivery,0,39,Pending,BGC Taguig,
+ORD-00482,CUST-1790,8/18/2024,15:46:24,Chicken Wings,Fast Food,1,251.87,251.87,PayPal,0,0,Pending,Mandaluyong,
+ORD-00483,CUST-3508,6/10/2024,20:37:47,Fish and Chips,Seafood,4,732.57,2930.28,Debit Card,85,39,Delivered,Makati City,3.7
+ORD-00484,CUST-5423,4/26/2024,22:36:31,Quesadilla,Mexican,1,151.41,151.41,Cash on Delivery,0,59,Pending,Cainta Rizal,
+ORD-00485,CUST-9381,9/29/2024,03:14:34,Veggie Pizza,Pizza,4,404.88,1619.52,PayPal,0,0,Refunded,Cainta Rizal,
+ORD-00486,CUST-9154,2/15/2024,17:21:56,Sushi Roll,Japanese,1,703.26,703.26,Debit Card,0,0,Refunded,Cainta Rizal,
+ORD-00487,CUST-3627,3/18/2024,13:47:57,Greek Salad,Salad,5,249.74,1248.7,Credit Card,60,69,Delivered,Imus Cavite,3.5
+ORD-00488,CUST-2458,7/11/2024,18:21:40,Fettuccine Alfredo,Pasta,4,233.1,932.4,Credit Card,45,0,Delivered,Antipolo Rizal,2.5
+ORD-00489,CUST-2659,9/16/2024,19:44:10,BBQ Ribs,Grill,2,641.89,1283.78,GCash,80,0,Delivered,Paranaque,4.3
+ORD-00490,CUST-1646,6/26/2024,09:13:48,Sushi Roll,Japanese,3,703.26,2109.78,GCash,21,0,Delivered,Navotas,4.5
+ORD-00491,CUST-2556,11/7/2024,07:25:01,Tempura,Japanese,4,700.48,2801.92,Credit Card,0,0,Pending,Makati City,
+ORD-00492,CUST-5395,11/26/2024,21:12:13,Veggie Pizza,Pizza,2,404.88,809.76,PayPal,60,49,Delivered,Quezon City,4.9
+ORD-00493,CUST-5453,5/24/2024,17:05:24,Pad Thai,Thai,2,617.57,1235.14,PayMaya,66,49,Delivered,Dasmariñas Cavite,4.9
+ORD-00494,CUST-3611,11/6/2024,15:35:59,Quesadilla,Mexican,2,151.41,302.82,Credit Card,31,69,Delivered,San Juan,4.3
+ORD-00495,CUST-8178,12/19/2024,21:14:56,Iced Tea,Beverage,4,556.26,2225.04,Debit Card,0,59,Refunded,Cainta Rizal,
+ORD-00496,CUST-2850,5/27/2024,11:32:01,Green Curry,Thai,5,341.99,1709.95,PayMaya,31,49,Delivered,Pateros,4.8
+ORD-00497,CUST-1202,1/18/2024,20:29:35,Nuggets,Fast Food,3,647.08,1941.24,PayPal,0,39,Pending,Bacoor Cavite,
+ORD-00498,CUST-2560,10/25/2024,01:53:10,Coffee,Beverage,5,718.64,3593.2,PayMaya,58,59,Delivered,Paranaque,3.8
+ORD-00499,CUST-3571,7/6/2024,03:54:36,Green Curry,Thai,4,341.99,1367.96,Cash on Delivery,86,59,Delivered,Dasmariñas Cavite,2.6
+ORD-00500,CUST-5557,11/26/2024,20:00:52,BBQ Ribs,Grill,2,641.89,1283.78,Credit Card,77,39,Delivered,Bacoor Cavite,3.1
+ORD-00501,CUST-8341,3/27/2024,11:46:30,Ice Cream,Dessert,4,505.07,2020.28,Credit Card,45,0,Delivered,Dasmariñas Cavite,3.6
+ORD-00502,CUST-1587,6/22/2024,14:58:36,Tempura,Japanese,1,700.48,700.48,Cash on Delivery,17,0,Delivered,Imus Cavite,3.5
+ORD-00503,CUST-5990,1/1/2024,01:34:54,Pepperoni Pizza,Pizza,5,601.06,3005.3,Cash on Delivery,0,69,Cancelled,Imus Cavite,
+ORD-00504,CUST-6439,3/21/2024,07:59:36,Shrimp Scampi,Seafood,3,544.87,1634.61,Cash on Delivery,21,29,Delivered,Cainta Rizal,4.6
+ORD-00505,CUST-2868,8/20/2024,23:57:00,Steak,Grill,3,701.49,2104.47,Credit Card,0,49,Pending,Paranaque,
+ORD-00506,CUST-5783,1/1/2024,20:28:37,Pad Thai,Thai,3,617.57,1852.71,Cash on Delivery,0,69,Refunded,Bacoor Cavite,
+ORD-00507,CUST-7704,5/25/2024,04:54:38,Margherita Pizza,Pizza,1,766.98,766.98,Credit Card,78,29,Delivered,Muntinlupa,4.6
+ORD-00508,CUST-4122,8/25/2024,05:33:04,Penne Arrabiata,Pasta,2,100.43,200.86,PayPal,65,29,Delivered,Malabon,3.6
+ORD-00509,CUST-3018,2/11/2024,20:26:58,Quesadilla,Mexican,1,151.41,151.41,PayMaya,0,69,Pending,Pateros,
+ORD-00510,CUST-1795,9/12/2024,17:15:40,Iced Tea,Beverage,5,556.26,2781.3,Cash on Delivery,78,0,Delivered,San Juan,3.8
+ORD-00511,CUST-3845,11/21/2024,18:19:58,Iced Tea,Beverage,4,556.26,2225.04,PayPal,0,29,Cancelled,Pasig City,
+ORD-00512,CUST-9259,2/10/2024,05:11:34,Tacos,Mexican,5,817.05,4085.25,PayMaya,0,39,Cancelled,San Juan,
+ORD-00513,CUST-3185,8/24/2024,12:13:57,Caesar Salad,Salad,3,499.6,1498.8,Debit Card,58,39,Delivered,San Juan,3.6
+ORD-00514,CUST-9975,8/21/2024,23:56:05,Grilled Chicken,Grill,3,492.9,1478.7,GCash,0,69,Refunded,Imus Cavite,
+ORD-00515,CUST-3173,9/2/2024,16:06:12,Fettuccine Alfredo,Pasta,2,233.1,466.2,PayPal,52,69,Delivered,Marikina City,3.4
+ORD-00516,CUST-6771,7/14/2024,16:37:38,Cheesecake,Dessert,3,371.47,1114.41,Cash on Delivery,0,0,Pending,Dasmariñas Cavite,
+ORD-00517,CUST-9747,8/14/2024,08:08:53,Coffee,Beverage,4,718.64,2874.56,GCash,0,69,Pending,San Juan,
+ORD-00518,CUST-1927,11/9/2024,21:56:47,Burger,Fast Food,5,572.36,2861.8,Debit Card,18,49,Delivered,Muntinlupa,2.9
+ORD-00519,CUST-3399,10/18/2024,08:13:52,Spaghetti Carbonara,Pasta,3,248.35,745.05,Credit Card,0,39,Pending,Caloocan,
+ORD-00520,CUST-4675,3/20/2024,05:25:34,Cheesecake,Dessert,1,371.47,371.47,PayPal,72,0,Delivered,Imus Cavite,4
+ORD-00521,CUST-5712,5/31/2024,00:41:11,Caesar Salad,Salad,5,499.6,2498,PayPal,0,69,Refunded,BGC Taguig,
+ORD-00522,CUST-5117,12/25/2024,19:27:51,Tacos,Mexican,4,817.05,3268.2,Debit Card,55,59,Delivered,Cainta Rizal,2.6
+ORD-00523,CUST-7025,12/3/2024,10:16:06,Fish and Chips,Seafood,2,732.57,1465.14,Cash on Delivery,0,69,Pending,Imus Cavite,
+ORD-00524,CUST-4170,10/13/2024,18:51:11,Fruit Shake,Beverage,2,743.51,1487.02,GCash,0,69,Refunded,Pateros,
+ORD-00525,CUST-8020,3/9/2024,21:43:45,Nuggets,Fast Food,2,647.08,1294.16,GCash,80,0,Delivered,Imus Cavite,3.4
+ORD-00526,CUST-1092,4/12/2024,14:53:29,Veggie Pizza,Pizza,2,404.88,809.76,GCash,0,39,Cancelled,Pateros,
+ORD-00527,CUST-5934,10/2/2024,14:47:01,Hawaiian Pizza,Pizza,1,102.94,102.94,PayMaya,56,59,Delivered,Antipolo Rizal,2.6
+ORD-00528,CUST-6207,8/1/2024,15:51:52,Green Curry,Thai,1,341.99,341.99,Cash on Delivery,0,69,Refunded,Paranaque,
+ORD-00529,CUST-3611,3/12/2024,09:47:03,Chocolate Cake,Dessert,1,829.3,829.3,PayMaya,0,59,Refunded,Imus Cavite,
+ORD-00530,CUST-6424,7/27/2024,13:32:16,Burrito,Mexican,1,339.18,339.18,GCash,43,29,Delivered,Caloocan,4.2
+ORD-00531,CUST-6668,3/25/2024,20:03:27,Lemonade,Beverage,5,524.56,2622.8,PayMaya,86,69,Delivered,Paranaque,2.5
+ORD-00532,CUST-7248,12/17/2024,06:31:04,Lemonade,Beverage,5,524.56,2622.8,Credit Card,20,69,Delivered,Valenzuela,4.7
+ORD-00533,CUST-9335,4/9/2024,15:35:50,Cheesecake,Dessert,3,371.47,1114.41,PayMaya,81,39,Delivered,Dasmariñas Cavite,3.8
+ORD-00534,CUST-3742,1/18/2024,00:43:37,Sushi Roll,Japanese,2,703.26,1406.52,Cash on Delivery,80,0,Delivered,Imus Cavite,4.9
+ORD-00535,CUST-4492,1/3/2024,20:19:33,Nuggets,Fast Food,2,647.08,1294.16,PayPal,0,69,Pending,San Juan,
+ORD-00536,CUST-8130,11/20/2024,12:57:47,Margherita Pizza,Pizza,2,766.98,1533.96,PayPal,0,69,Cancelled,Quezon City,
+ORD-00537,CUST-1889,10/17/2024,01:31:37,Hawaiian Pizza,Pizza,1,102.94,102.94,Debit Card,57,0,Delivered,Muntinlupa,2.7
+ORD-00538,CUST-5237,8/4/2024,17:43:18,Nuggets,Fast Food,5,647.08,3235.4,PayMaya,0,29,Refunded,Valenzuela,
+ORD-00539,CUST-9762,6/24/2024,04:47:45,Burrito,Mexican,4,339.18,1356.72,Credit Card,17,49,Delivered,Cainta Rizal,4.2
+ORD-00540,CUST-6860,1/25/2024,13:25:01,Iced Tea,Beverage,1,556.26,556.26,Cash on Delivery,0,0,Pending,Mandaluyong,
+ORD-00541,CUST-1504,4/22/2024,13:28:22,Ramen,Japanese,5,85,425,PayMaya,51,49,Delivered,Marikina City,3.5
+ORD-00542,CUST-9941,7/26/2024,04:16:47,Pesto Pasta,Pasta,2,580.41,1160.82,GCash,0,49,Pending,Pasig City,
+ORD-00543,CUST-3316,4/25/2024,18:05:16,Tom Yum Soup,Thai,1,199.72,199.72,Credit Card,0,59,Cancelled,BGC Taguig,
+ORD-00544,CUST-5992,1/2/2024,22:52:53,Coffee,Beverage,5,718.64,3593.2,Debit Card,83,59,Delivered,Navotas,4.9
+ORD-00545,CUST-5140,3/23/2024,05:31:52,Quesadilla,Mexican,5,151.41,757.05,Debit Card,35,29,Delivered,Mandaluyong,3.1
+ORD-00546,CUST-8557,3/11/2024,10:22:44,Coffee,Beverage,1,718.64,718.64,PayPal,0,59,Refunded,Imus Cavite,
+ORD-00547,CUST-8982,1/29/2024,09:45:24,Sushi Roll,Japanese,1,703.26,703.26,GCash,27,29,Delivered,Navotas,4.3
+ORD-00548,CUST-8383,2/19/2024,19:03:06,Caesar Salad,Salad,1,499.6,499.6,GCash,23,29,Delivered,Cainta Rizal,3.3
+ORD-00549,CUST-6182,9/13/2024,02:15:39,Ramen,Japanese,5,85,425,PayMaya,87,59,Delivered,Marikina City,3.4
+ORD-00550,CUST-8145,1/2/2024,21:02:11,Tempura,Japanese,2,700.48,1400.96,GCash,0,29,Refunded,Navotas,
+ORD-00551,CUST-8978,2/22/2024,03:49:15,Pad Thai,Thai,4,617.57,2470.28,Cash on Delivery,72,39,Delivered,Mandaluyong,4.4
+ORD-00552,CUST-3293,3/9/2024,06:17:47,Fruit Shake,Beverage,1,743.51,743.51,Cash on Delivery,0,39,Refunded,Las Piñas,
+ORD-00553,CUST-7637,4/12/2024,05:31:29,Nuggets,Fast Food,1,647.08,647.08,Cash on Delivery,79,69,Delivered,Las Piñas,2.6
+ORD-00554,CUST-3435,12/17/2024,23:21:41,Hotdog,Fast Food,5,291.77,1458.85,GCash,84,59,Delivered,Valenzuela,3.7
+ORD-00555,CUST-7500,3/27/2024,17:22:07,Iced Tea,Beverage,3,556.26,1668.78,GCash,74,59,Delivered,Bacoor Cavite,3.8
+ORD-00556,CUST-9423,1/5/2024,02:43:17,Caesar Salad,Salad,5,499.6,2498,Debit Card,0,29,Pending,Pateros,
+ORD-00557,CUST-3395,3/2/2024,20:03:37,Lasagna,Pasta,5,469.12,2345.6,PayPal,0,69,Cancelled,Dasmariñas Cavite,
+ORD-00558,CUST-7052,12/30/2024,17:44:52,Green Curry,Thai,1,341.99,341.99,Debit Card,77,29,Delivered,BGC Taguig,2.7
+ORD-00559,CUST-7358,9/16/2024,15:40:10,Fettuccine Alfredo,Pasta,5,233.1,1165.5,PayMaya,0,39,Refunded,Pateros,
+ORD-00560,CUST-2691,12/8/2024,08:39:36,Hotdog,Fast Food,1,291.77,291.77,PayPal,0,39,Pending,Bacoor Cavite,
+ORD-00561,CUST-3848,9/3/2024,01:16:20,Cobb Salad,Salad,3,533.73,1601.19,PayMaya,0,59,Cancelled,Valenzuela,
+ORD-00562,CUST-7165,5/21/2024,20:48:45,Iced Tea,Beverage,1,556.26,556.26,Debit Card,0,39,Cancelled,Bacoor Cavite,
+ORD-00563,CUST-3276,6/6/2024,14:43:24,Green Curry,Thai,3,341.99,1025.97,PayMaya,76,59,Delivered,Marikina City,2.5
+ORD-00564,CUST-4465,3/30/2024,07:40:09,Nuggets,Fast Food,5,647.08,3235.4,Debit Card,0,39,Pending,Marikina City,
+ORD-00565,CUST-4773,3/2/2024,02:40:36,Tom Yum Soup,Thai,5,199.72,998.6,PayMaya,0,0,Pending,Malabon,
+ORD-00566,CUST-8848,10/6/2024,17:16:09,BBQ Chicken Pizza,Pizza,4,146.94,587.76,Debit Card,0,49,Pending,Antipolo Rizal,
+ORD-00567,CUST-3639,3/3/2024,14:55:26,Quesadilla,Mexican,1,151.41,151.41,Debit Card,20,29,Delivered,Bacoor Cavite,3.9
+ORD-00568,CUST-9464,1/16/2024,05:17:07,Coffee,Beverage,2,718.64,1437.28,PayMaya,36,39,Delivered,Cainta Rizal,4.8
+ORD-00569,CUST-8723,8/6/2024,21:10:35,Fries,Fast Food,3,99.26,297.78,PayMaya,42,49,Delivered,Marikina City,4
+ORD-00570,CUST-9369,3/26/2024,04:37:08,Quesadilla,Mexican,5,151.41,757.05,GCash,89,29,Delivered,Marikina City,4.1
+ORD-00571,CUST-2127,10/8/2024,05:54:36,Pad Thai,Thai,4,617.57,2470.28,Debit Card,0,59,Cancelled,Valenzuela,
+ORD-00572,CUST-9263,5/29/2024,16:45:54,Veggie Pizza,Pizza,1,404.88,404.88,PayPal,40,59,Delivered,San Juan,4.6
+ORD-00573,CUST-1639,11/16/2024,23:40:14,Hawaiian Pizza,Pizza,5,102.94,514.7,Cash on Delivery,37,49,Delivered,Bacoor Cavite,4.8
+ORD-00574,CUST-1019,10/19/2024,04:43:09,BBQ Chicken Pizza,Pizza,1,146.94,146.94,PayPal,31,59,Delivered,San Juan,3.8
+ORD-00575,CUST-9680,7/21/2024,17:48:17,Quesadilla,Mexican,3,151.41,454.23,PayMaya,0,0,Refunded,Paranaque,
+ORD-00576,CUST-2600,12/30/2024,10:43:24,Steak,Grill,4,701.49,2805.96,PayMaya,90,69,Delivered,Pasig City,4.8
+ORD-00577,CUST-5641,4/8/2024,20:16:47,Steak,Grill,2,701.49,1402.98,Cash on Delivery,0,0,Refunded,Imus Cavite,
+ORD-00578,CUST-9515,6/7/2024,16:51:48,Greek Salad,Salad,2,249.74,499.48,Credit Card,15,59,Delivered,Valenzuela,3.8
+ORD-00579,CUST-5155,9/11/2024,04:48:43,Fettuccine Alfredo,Pasta,3,233.1,699.3,GCash,61,0,Delivered,Imus Cavite,2.9
+ORD-00580,CUST-7511,6/13/2024,11:52:47,Coffee,Beverage,3,718.64,2155.92,Debit Card,0,39,Cancelled,San Juan,
+ORD-00581,CUST-5157,8/2/2024,09:59:27,Ice Cream,Dessert,4,505.07,2020.28,GCash,62,59,Delivered,Antipolo Rizal,3.9
+ORD-00582,CUST-2951,5/13/2024,17:38:00,Burrito,Mexican,2,339.18,678.36,PayPal,0,69,Refunded,Paranaque,
+ORD-00583,CUST-1852,6/22/2024,10:33:57,Spaghetti Carbonara,Pasta,1,248.35,248.35,Debit Card,80,49,Delivered,Valenzuela,4.5
+ORD-00584,CUST-8727,9/3/2024,22:47:58,Burger,Fast Food,1,572.36,572.36,Cash on Delivery,0,29,Refunded,San Juan,
+ORD-00585,CUST-7296,2/4/2024,05:31:50,Nuggets,Fast Food,3,647.08,1941.24,PayMaya,62,0,Delivered,Cainta Rizal,4
+ORD-00586,CUST-1941,9/11/2024,19:59:47,Chocolate Cake,Dessert,3,829.3,2487.9,Debit Card,0,59,Pending,Dasmariñas Cavite,
+ORD-00587,CUST-9489,6/19/2024,11:30:57,Burger,Fast Food,2,572.36,1144.72,GCash,0,69,Refunded,Las Piñas,
+ORD-00588,CUST-4795,1/14/2024,01:15:42,Fruit Shake,Beverage,5,743.51,3717.55,Cash on Delivery,0,69,Cancelled,Marikina City,
+ORD-00589,CUST-5520,9/18/2024,18:21:45,Hotdog,Fast Food,3,291.77,875.31,PayMaya,15,29,Delivered,Navotas,2.7
+ORD-00590,CUST-9482,9/17/2024,01:42:09,Burrito,Mexican,4,339.18,1356.72,Credit Card,0,29,Cancelled,Quezon City,
+ORD-00591,CUST-5530,12/22/2024,23:21:16,Pepperoni Pizza,Pizza,5,601.06,3005.3,Debit Card,86,59,Delivered,Cainta Rizal,3.4
+ORD-00592,CUST-5277,3/16/2024,13:06:22,Shrimp Scampi,Seafood,4,544.87,2179.48,Debit Card,0,0,Cancelled,San Juan,
+ORD-00593,CUST-2917,7/15/2024,14:28:51,Margherita Pizza,Pizza,5,766.98,3834.9,Cash on Delivery,79,39,Delivered,Muntinlupa,3.3
+ORD-00594,CUST-4985,12/6/2024,05:57:55,Cheesecake,Dessert,5,371.47,1857.35,GCash,71,49,Delivered,Pateros,3.9
+ORD-00595,CUST-8896,9/21/2024,16:55:22,Shrimp Scampi,Seafood,5,544.87,2724.35,Credit Card,0,0,Refunded,Muntinlupa,
+ORD-00596,CUST-4767,1/27/2024,05:39:04,Tacos,Mexican,2,817.05,1634.1,GCash,0,69,Pending,San Juan,
+ORD-00597,CUST-7536,5/17/2024,03:05:44,Chocolate Cake,Dessert,5,829.3,4146.5,PayPal,48,29,Delivered,Malabon,3.2
+ORD-00598,CUST-5408,1/30/2024,12:38:23,Ice Cream,Dessert,2,505.07,1010.14,Debit Card,55,39,Delivered,Las Piñas,3
+ORD-00599,CUST-5348,7/12/2024,19:00:39,Penne Arrabiata,Pasta,2,100.43,200.86,Debit Card,0,29,Pending,Paranaque,
+ORD-00600,CUST-2285,3/19/2024,17:55:16,Caesar Salad,Salad,5,499.6,2498,PayPal,34,0,Delivered,Dasmariñas Cavite,2.8
+ORD-00601,CUST-9066,8/26/2024,09:16:55,Burger,Fast Food,5,572.36,2861.8,Cash on Delivery,76,39,Delivered,Muntinlupa,4.1
+ORD-00602,CUST-3101,7/9/2024,14:38:14,Lasagna,Pasta,5,469.12,2345.6,Credit Card,65,29,Delivered,Bacoor Cavite,4.4
+ORD-00603,CUST-9232,11/6/2024,09:44:08,Grilled Salmon,Seafood,4,154.47,617.88,GCash,0,0,Cancelled,Valenzuela,
+ORD-00604,CUST-1137,11/30/2024,03:30:37,Lasagna,Pasta,4,469.12,1876.48,Credit Card,81,49,Delivered,Las Piñas,3.3
+ORD-00605,CUST-4066,5/27/2024,08:31:31,Iced Tea,Beverage,1,556.26,556.26,Cash on Delivery,61,59,Delivered,Muntinlupa,4.7
+ORD-00606,CUST-6995,4/2/2024,02:17:49,Cobb Salad,Salad,4,533.73,2134.92,Debit Card,0,39,Cancelled,Dasmariñas Cavite,
+ORD-00607,CUST-6981,6/13/2024,15:26:02,Fettuccine Alfredo,Pasta,4,233.1,932.4,PayMaya,0,39,Pending,Muntinlupa,
+ORD-00608,CUST-2636,6/24/2024,01:05:55,Lasagna,Pasta,5,469.12,2345.6,PayPal,88,69,Delivered,Muntinlupa,3.1
+ORD-00609,CUST-3450,11/8/2024,06:38:22,Caesar Salad,Salad,5,499.6,2498,PayMaya,63,29,Delivered,Makati City,2.9
+ORD-00610,CUST-8972,3/9/2024,14:05:56,Quesadilla,Mexican,4,151.41,605.64,GCash,81,59,Delivered,Muntinlupa,4.3
+ORD-00611,CUST-4530,8/6/2024,07:30:36,Coffee,Beverage,1,718.64,718.64,GCash,27,69,Delivered,Dasmariñas Cavite,2.9
+ORD-00612,CUST-5256,11/21/2024,19:46:59,Margherita Pizza,Pizza,4,766.98,3067.92,GCash,0,39,Pending,Navotas,
+ORD-00613,CUST-4259,8/5/2024,14:50:27,Ice Cream,Dessert,3,505.07,1515.21,Cash on Delivery,17,49,Delivered,Antipolo Rizal,2.8
+ORD-00614,CUST-6818,9/9/2024,09:11:07,Cheesecake,Dessert,2,371.47,742.94,GCash,0,39,Refunded,Bacoor Cavite,
+ORD-00615,CUST-3373,7/8/2024,07:46:15,Fish and Chips,Seafood,1,732.57,732.57,Debit Card,51,49,Delivered,Malabon,4.1
+ORD-00616,CUST-4739,6/12/2024,19:36:52,Lemonade,Beverage,5,524.56,2622.8,GCash,24,0,Delivered,Malabon,2.9
+ORD-00617,CUST-7479,9/10/2024,14:31:23,Sushi Roll,Japanese,3,703.26,2109.78,GCash,0,69,Cancelled,Pateros,
+ORD-00618,CUST-7782,10/30/2024,07:12:20,Tom Yum Soup,Thai,5,199.72,998.6,Debit Card,0,49,Cancelled,Marikina City,
+ORD-00619,CUST-5122,11/27/2024,17:49:53,Fries,Fast Food,2,99.26,198.52,PayPal,0,29,Pending,Quezon City,
+ORD-00620,CUST-8752,3/22/2024,18:40:06,Spaghetti Carbonara,Pasta,4,248.35,993.4,Cash on Delivery,27,0,Delivered,BGC Taguig,4.8
+ORD-00621,CUST-2702,1/11/2024,05:44:19,Burrito,Mexican,5,339.18,1695.9,GCash,0,0,Refunded,Cainta Rizal,
+ORD-00622,CUST-8260,3/1/2024,07:15:43,Pepperoni Pizza,Pizza,4,601.06,2404.24,PayPal,44,29,Delivered,Pasig City,4.3
+ORD-00623,CUST-6328,2/20/2024,23:35:28,Chocolate Cake,Dessert,2,829.3,1658.6,PayMaya,19,69,Delivered,Pateros,3.4
+ORD-00624,CUST-3213,12/4/2024,05:21:36,Cheesecake,Dessert,3,371.47,1114.41,PayPal,0,49,Cancelled,Imus Cavite,
+ORD-00625,CUST-9745,3/9/2024,18:06:03,Iced Tea,Beverage,5,556.26,2781.3,GCash,87,49,Delivered,Navotas,3.8
+ORD-00626,CUST-8239,7/6/2024,01:19:08,Cheesecake,Dessert,2,371.47,742.94,GCash,0,0,Refunded,Navotas,
+ORD-00627,CUST-3233,6/9/2024,02:01:04,Greek Salad,Salad,2,249.74,499.48,GCash,16,0,Delivered,Caloocan,3.8
+ORD-00628,CUST-8816,7/1/2024,05:14:30,Cheesecake,Dessert,1,371.47,371.47,GCash,0,49,Pending,Makati City,
+ORD-00629,CUST-1118,10/24/2024,10:25:06,Grilled Salmon,Seafood,3,154.47,463.41,Cash on Delivery,0,29,Cancelled,Navotas,
+ORD-00630,CUST-7385,3/14/2024,05:36:32,Quesadilla,Mexican,5,151.41,757.05,PayMaya,65,29,Delivered,Paranaque,2.9
+ORD-00631,CUST-9464,4/12/2024,03:09:13,Pepperoni Pizza,Pizza,4,601.06,2404.24,Cash on Delivery,0,29,Pending,Muntinlupa,
+ORD-00632,CUST-5744,4/20/2024,13:22:50,Cheesecake,Dessert,3,371.47,1114.41,Credit Card,39,0,Delivered,Pateros,3
+ORD-00633,CUST-9060,8/27/2024,21:39:19,Fish and Chips,Seafood,3,732.57,2197.71,Debit Card,0,59,Pending,Malabon,
+ORD-00634,CUST-4046,1/8/2024,12:46:41,Hawaiian Pizza,Pizza,1,102.94,102.94,Credit Card,0,0,Cancelled,Caloocan,
+ORD-00635,CUST-4814,4/14/2024,13:04:49,Veggie Pizza,Pizza,4,404.88,1619.52,Credit Card,0,0,Pending,Pasig City,
+ORD-00636,CUST-9165,1/6/2024,17:14:43,BBQ Ribs,Grill,2,641.89,1283.78,GCash,68,39,Delivered,Pateros,4.5
+ORD-00637,CUST-7429,9/27/2024,15:54:11,Hotdog,Fast Food,3,291.77,875.31,Credit Card,33,0,Delivered,Imus Cavite,3.2
+ORD-00638,CUST-7251,7/1/2024,14:05:08,Lasagna,Pasta,2,469.12,938.24,Credit Card,0,39,Refunded,Mandaluyong,
+ORD-00639,CUST-5049,10/25/2024,07:38:11,Caesar Salad,Salad,4,499.6,1998.4,PayPal,0,49,Refunded,BGC Taguig,
+ORD-00640,CUST-4415,3/18/2024,08:29:27,Shrimp Scampi,Seafood,1,544.87,544.87,PayMaya,0,69,Cancelled,Valenzuela,
+ORD-00641,CUST-9534,9/21/2024,15:30:09,Ramen,Japanese,3,85,255,Credit Card,20,69,Delivered,Muntinlupa,4.8
+ORD-00642,CUST-2850,7/5/2024,21:23:05,Ramen,Japanese,2,85,170,Debit Card,21,69,Delivered,San Juan,3
+ORD-00643,CUST-2960,5/6/2024,00:41:05,Burger,Fast Food,2,572.36,1144.72,PayMaya,0,39,Refunded,Paranaque,
+ORD-00644,CUST-8786,1/4/2024,11:13:56,Hotdog,Fast Food,5,291.77,1458.85,PayPal,0,69,Refunded,Cainta Rizal,
+ORD-00645,CUST-6544,3/1/2024,04:37:46,Tom Yum Soup,Thai,1,199.72,199.72,PayPal,35,49,Delivered,BGC Taguig,2.7
+ORD-00646,CUST-2759,1/24/2024,05:08:40,Green Curry,Thai,2,341.99,683.98,Debit Card,0,59,Pending,Dasmariñas Cavite,
+ORD-00647,CUST-6690,3/31/2024,08:41:05,Tempura,Japanese,5,700.48,3502.4,PayMaya,0,69,Refunded,Las Piñas,
+ORD-00648,CUST-5107,1/9/2024,07:01:22,Tacos,Mexican,3,817.05,2451.15,Credit Card,0,29,Pending,Dasmariñas Cavite,
+ORD-00649,CUST-4057,10/1/2024,10:13:53,Fish and Chips,Seafood,5,732.57,3662.85,Cash on Delivery,84,69,Delivered,Navotas,3.7
+ORD-00650,CUST-3627,5/5/2024,16:55:27,Shrimp Scampi,Seafood,3,544.87,1634.61,Credit Card,0,59,Refunded,Bacoor Cavite,
+ORD-00651,CUST-9873,3/1/2024,04:56:31,Fish and Chips,Seafood,3,732.57,2197.71,GCash,0,39,Refunded,Pateros,
+ORD-00652,CUST-1306,1/1/2024,06:42:33,Grilled Chicken,Grill,4,492.9,1971.6,Cash on Delivery,0,29,Pending,Navotas,
+ORD-00653,CUST-7348,10/28/2024,08:59:55,Lemonade,Beverage,2,524.56,1049.12,Debit Card,23,69,Delivered,Bacoor Cavite,4.9
+ORD-00654,CUST-6276,9/22/2024,08:06:39,BBQ Ribs,Grill,5,641.89,3209.45,Credit Card,51,39,Delivered,Mandaluyong,3.5
+ORD-00655,CUST-3926,7/22/2024,04:34:56,Nuggets,Fast Food,1,647.08,647.08,Credit Card,0,29,Refunded,Las Piñas,
+ORD-00656,CUST-7366,2/11/2024,13:49:35,BBQ Ribs,Grill,2,641.89,1283.78,PayPal,19,59,Delivered,Dasmariñas Cavite,4.1
+ORD-00657,CUST-2161,7/23/2024,05:00:37,Lemonade,Beverage,5,524.56,2622.8,Credit Card,21,39,Delivered,Las Piñas,3.1
+ORD-00658,CUST-7814,9/11/2024,16:01:37,BBQ Ribs,Grill,1,641.89,641.89,GCash,22,39,Delivered,BGC Taguig,3.9
+ORD-00659,CUST-2153,11/15/2024,20:54:31,Lemonade,Beverage,3,524.56,1573.68,GCash,0,0,Cancelled,Quezon City,
+ORD-00660,CUST-4164,3/24/2024,20:20:03,Chocolate Cake,Dessert,1,829.3,829.3,Cash on Delivery,44,59,Delivered,Paranaque,3.5
+ORD-00661,CUST-7802,8/9/2024,09:02:34,Lasagna,Pasta,5,469.12,2345.6,PayPal,0,59,Pending,Mandaluyong,
+ORD-00662,CUST-7997,10/24/2024,14:16:44,Coffee,Beverage,3,718.64,2155.92,Credit Card,0,49,Pending,Marikina City,
+ORD-00663,CUST-9747,11/3/2024,18:16:38,Lasagna,Pasta,5,469.12,2345.6,Cash on Delivery,79,39,Delivered,Pateros,4.1
+ORD-00664,CUST-7090,12/28/2024,13:02:12,Green Curry,Thai,3,341.99,1025.97,PayMaya,0,39,Cancelled,San Juan,
+ORD-00665,CUST-5162,11/16/2024,20:19:20,Tempura,Japanese,5,700.48,3502.4,GCash,87,59,Delivered,Pateros,3
+ORD-00666,CUST-5660,6/22/2024,19:00:01,Burrito,Mexican,1,339.18,339.18,Cash on Delivery,0,0,Pending,Makati City,
+ORD-00667,CUST-6159,7/20/2024,00:28:08,Veggie Pizza,Pizza,3,404.88,1214.64,Credit Card,53,29,Delivered,Muntinlupa,3
+ORD-00668,CUST-3534,12/22/2024,22:44:43,Ice Cream,Dessert,5,505.07,2525.35,Credit Card,0,59,Cancelled,BGC Taguig,
+ORD-00669,CUST-5093,6/27/2024,18:57:27,Green Curry,Thai,2,341.99,683.98,Debit Card,48,39,Delivered,Muntinlupa,4.7
+ORD-00670,CUST-4562,11/10/2024,23:45:35,Ramen,Japanese,1,85,85,PayPal,0,49,Cancelled,Quezon City,
+ORD-00671,CUST-2562,10/8/2024,00:15:33,Tempura,Japanese,4,700.48,2801.92,Cash on Delivery,77,69,Delivered,Caloocan,4.3
+ORD-00672,CUST-8115,1/15/2024,12:19:42,Coffee,Beverage,4,718.64,2874.56,PayMaya,22,39,Delivered,Mandaluyong,3.4
+ORD-00673,CUST-1674,12/3/2024,18:59:52,Pesto Pasta,Pasta,5,580.41,2902.05,GCash,63,0,Delivered,Imus Cavite,3.3
+ORD-00674,CUST-4617,8/7/2024,09:22:11,Hawaiian Pizza,Pizza,3,102.94,308.82,Debit Card,0,69,Cancelled,BGC Taguig,
+ORD-00675,CUST-9269,9/18/2024,14:44:07,Burrito,Mexican,4,339.18,1356.72,Credit Card,0,59,Refunded,Paranaque,
+ORD-00676,CUST-1807,6/16/2024,17:55:56,Sushi Roll,Japanese,4,703.26,2813.04,Cash on Delivery,31,39,Delivered,Valenzuela,2.7
+ORD-00677,CUST-3136,4/11/2024,23:13:03,Pepperoni Pizza,Pizza,4,601.06,2404.24,Debit Card,0,49,Cancelled,Dasmariñas Cavite,
+ORD-00678,CUST-9589,8/5/2024,05:01:05,Penne Arrabiata,Pasta,4,100.43,401.72,Debit Card,88,29,Delivered,Paranaque,3.9
+ORD-00679,CUST-7776,1/28/2024,19:46:13,Cobb Salad,Salad,4,533.73,2134.92,PayMaya,88,0,Delivered,Navotas,2.8
+ORD-00680,CUST-6729,5/15/2024,06:27:52,Penne Arrabiata,Pasta,3,100.43,301.29,Cash on Delivery,18,39,Delivered,Pateros,2.9
+ORD-00681,CUST-3555,8/30/2024,00:28:43,Hawaiian Pizza,Pizza,4,102.94,411.76,PayPal,44,29,Delivered,Quezon City,4.2
+ORD-00682,CUST-5713,2/13/2024,15:22:49,Chicken Wings,Fast Food,2,251.87,503.74,Credit Card,0,29,Cancelled,Malabon,
+ORD-00683,CUST-9814,9/26/2024,10:38:24,BBQ Chicken Pizza,Pizza,3,146.94,440.82,Debit Card,75,0,Delivered,Las Piñas,3.3
+ORD-00684,CUST-3315,7/31/2024,05:02:34,Chocolate Cake,Dessert,3,829.3,2487.9,PayPal,0,49,Cancelled,Makati City,
+ORD-00685,CUST-4288,5/26/2024,06:13:42,Iced Tea,Beverage,5,556.26,2781.3,PayPal,47,29,Delivered,Cainta Rizal,2.7
+ORD-00686,CUST-2091,4/15/2024,08:31:35,Chicken Wings,Fast Food,4,251.87,1007.48,PayMaya,0,0,Pending,Muntinlupa,
+ORD-00687,CUST-7237,9/14/2024,11:26:12,Tom Yum Soup,Thai,1,199.72,199.72,Cash on Delivery,52,69,Delivered,Mandaluyong,3.5
+ORD-00688,CUST-9709,12/17/2024,00:41:53,Tempura,Japanese,4,700.48,2801.92,Credit Card,0,59,Refunded,Marikina City,
+ORD-00689,CUST-1352,3/18/2024,05:39:04,Grilled Chicken,Grill,4,492.9,1971.6,Credit Card,0,69,Cancelled,Paranaque,
+ORD-00690,CUST-1301,12/24/2024,04:10:49,Chocolate Cake,Dessert,3,829.3,2487.9,GCash,77,49,Delivered,Navotas,4.4
+ORD-00691,CUST-2015,5/18/2024,00:21:51,Ramen,Japanese,2,85,170,PayPal,0,39,Cancelled,Muntinlupa,
+ORD-00692,CUST-4695,12/7/2024,05:51:56,Tacos,Mexican,1,817.05,817.05,Debit Card,0,39,Cancelled,Malabon,
+ORD-00693,CUST-4726,12/14/2024,10:16:48,Burrito,Mexican,2,339.18,678.36,PayMaya,63,59,Delivered,Paranaque,4.9
+ORD-00694,CUST-4387,8/10/2024,11:48:05,Hawaiian Pizza,Pizza,4,102.94,411.76,PayPal,57,49,Delivered,Pasig City,3.9
+ORD-00695,CUST-6062,8/13/2024,15:35:55,Cheesecake,Dessert,2,371.47,742.94,PayPal,0,29,Refunded,Bacoor Cavite,
+ORD-00696,CUST-3589,12/19/2024,05:44:20,Veggie Pizza,Pizza,4,404.88,1619.52,GCash,0,29,Refunded,Quezon City,
+ORD-00697,CUST-6221,8/4/2024,10:47:17,Cheesecake,Dessert,1,371.47,371.47,PayMaya,55,29,Delivered,San Juan,4.3
+ORD-00698,CUST-1429,4/27/2024,19:24:33,Fish and Chips,Seafood,3,732.57,2197.71,Cash on Delivery,39,0,Delivered,Cainta Rizal,2.8
+ORD-00699,CUST-4804,4/13/2024,15:20:23,Fruit Shake,Beverage,5,743.51,3717.55,Debit Card,0,29,Cancelled,Makati City,
+ORD-00700,CUST-7126,5/19/2024,12:33:30,Pepperoni Pizza,Pizza,4,601.06,2404.24,Debit Card,79,59,Delivered,Valenzuela,3.7
+ORD-00701,CUST-1245,7/9/2024,20:36:17,Steak,Grill,2,701.49,1402.98,GCash,39,29,Delivered,San Juan,2.6
+ORD-00702,CUST-9027,3/27/2024,10:21:20,Penne Arrabiata,Pasta,2,100.43,200.86,PayPal,37,49,Delivered,Malabon,4.7
+ORD-00703,CUST-7232,12/2/2024,14:55:39,Shrimp Scampi,Seafood,2,544.87,1089.74,PayPal,66,0,Delivered,Malabon,4
+ORD-00704,CUST-9605,6/2/2024,01:45:03,Lemonade,Beverage,5,524.56,2622.8,PayPal,0,59,Cancelled,BGC Taguig,
+ORD-00705,CUST-7481,7/21/2024,04:48:04,Margherita Pizza,Pizza,4,766.98,3067.92,PayPal,20,29,Delivered,BGC Taguig,3.8
+ORD-00706,CUST-1807,8/4/2024,14:08:58,Tacos,Mexican,5,817.05,4085.25,Debit Card,0,69,Refunded,Caloocan,
+ORD-00707,CUST-8558,6/19/2024,16:56:20,Burrito,Mexican,3,339.18,1017.54,Debit Card,0,39,Refunded,San Juan,
+ORD-00708,CUST-3330,4/24/2024,08:11:26,Lemonade,Beverage,1,524.56,524.56,PayMaya,0,59,Pending,Pateros,
+ORD-00709,CUST-7440,2/5/2024,02:58:09,Grilled Chicken,Grill,1,492.9,492.9,PayMaya,89,69,Delivered,Malabon,3.9
+ORD-00710,CUST-8449,6/24/2024,02:33:38,Fries,Fast Food,2,99.26,198.52,Credit Card,90,69,Delivered,Muntinlupa,4.7
+ORD-00711,CUST-6946,5/5/2024,20:35:45,Spaghetti Carbonara,Pasta,1,248.35,248.35,Credit Card,29,69,Delivered,Bacoor Cavite,3.6
+ORD-00712,CUST-7204,10/1/2024,16:19:09,Tacos,Mexican,5,817.05,4085.25,Cash on Delivery,0,29,Cancelled,Valenzuela,
+ORD-00713,CUST-3459,1/18/2024,01:14:03,Spaghetti Carbonara,Pasta,3,248.35,745.05,Debit Card,0,69,Cancelled,Pasig City,
+ORD-00714,CUST-8311,3/10/2024,11:09:32,Chicken Wings,Fast Food,4,251.87,1007.48,GCash,54,69,Delivered,Marikina City,4.4
+ORD-00715,CUST-9169,2/15/2024,15:40:56,Veggie Pizza,Pizza,2,404.88,809.76,Cash on Delivery,47,0,Delivered,Makati City,3.6
+ORD-00716,CUST-7719,8/24/2024,02:49:15,BBQ Ribs,Grill,2,641.89,1283.78,PayMaya,90,69,Delivered,Quezon City,3.7
+ORD-00717,CUST-4401,8/21/2024,11:44:40,Fruit Shake,Beverage,1,743.51,743.51,Credit Card,85,39,Delivered,Marikina City,4
+ORD-00718,CUST-5889,2/27/2024,13:50:51,Chicken Wings,Fast Food,3,251.87,755.61,GCash,33,0,Delivered,Quezon City,4.2
+ORD-00719,CUST-3906,1/20/2024,01:00:19,Margherita Pizza,Pizza,4,766.98,3067.92,PayMaya,35,69,Delivered,Antipolo Rizal,3.2
+ORD-00720,CUST-6289,5/19/2024,21:12:05,Hotdog,Fast Food,1,291.77,291.77,GCash,0,39,Refunded,Valenzuela,
+ORD-00721,CUST-2063,11/14/2024,13:25:17,Nuggets,Fast Food,4,647.08,2588.32,GCash,0,59,Refunded,Dasmariñas Cavite,
+ORD-00722,CUST-4425,2/22/2024,06:03:27,BBQ Chicken Pizza,Pizza,3,146.94,440.82,Cash on Delivery,82,49,Delivered,BGC Taguig,3.8
+ORD-00723,CUST-5705,2/12/2024,10:46:14,Coffee,Beverage,5,718.64,3593.2,PayMaya,76,69,Delivered,Cainta Rizal,4.2
+ORD-00724,CUST-6797,11/25/2024,06:02:59,Tempura,Japanese,3,700.48,2101.44,Debit Card,0,59,Cancelled,Cainta Rizal,
+ORD-00725,CUST-9154,8/6/2024,12:07:55,BBQ Ribs,Grill,5,641.89,3209.45,PayMaya,0,69,Pending,Marikina City,
+ORD-00726,CUST-4171,12/9/2024,04:20:32,Lemonade,Beverage,2,524.56,1049.12,Credit Card,0,39,Pending,Mandaluyong,
+ORD-00727,CUST-7793,1/10/2024,07:34:23,Shrimp Scampi,Seafood,1,544.87,544.87,PayMaya,0,29,Pending,BGC Taguig,
+ORD-00728,CUST-4478,5/9/2024,15:10:09,Green Curry,Thai,5,341.99,1709.95,Credit Card,0,69,Refunded,Las Piñas,
+ORD-00729,CUST-6042,9/24/2024,23:25:30,Sushi Roll,Japanese,3,703.26,2109.78,GCash,0,0,Refunded,Bacoor Cavite,
+ORD-00730,CUST-1477,8/1/2024,14:18:42,Tempura,Japanese,1,700.48,700.48,Debit Card,57,39,Delivered,Las Piñas,3.5
+ORD-00731,CUST-3545,5/8/2024,08:37:17,Pad Thai,Thai,4,617.57,2470.28,PayPal,19,69,Delivered,Pateros,2.8
+ORD-00732,CUST-9537,12/12/2024,10:35:10,Cheesecake,Dessert,3,371.47,1114.41,GCash,67,69,Delivered,Antipolo Rizal,2.6
+ORD-00733,CUST-4412,10/8/2024,13:09:20,Tempura,Japanese,5,700.48,3502.4,Cash on Delivery,0,0,Cancelled,Malabon,
+ORD-00734,CUST-7147,11/6/2024,12:12:33,Green Curry,Thai,1,341.99,341.99,PayPal,50,0,Delivered,Imus Cavite,3.3
+ORD-00735,CUST-4070,11/23/2024,03:47:27,Spaghetti Carbonara,Pasta,5,248.35,1241.75,Cash on Delivery,0,49,Cancelled,Mandaluyong,
+ORD-00736,CUST-5448,12/1/2024,18:35:50,Ramen,Japanese,3,85,255,PayMaya,0,0,Pending,Quezon City,
+ORD-00737,CUST-3867,7/12/2024,00:52:59,Caesar Salad,Salad,3,499.6,1498.8,Credit Card,53,29,Delivered,Navotas,3.8
+ORD-00738,CUST-8907,10/31/2024,20:12:29,Hotdog,Fast Food,2,291.77,583.54,Cash on Delivery,71,59,Delivered,Pasig City,2.6
+ORD-00739,CUST-6084,3/14/2024,20:54:04,Pad Thai,Thai,4,617.57,2470.28,GCash,0,59,Pending,Pasig City,
+ORD-00740,CUST-4361,10/25/2024,20:05:11,Margherita Pizza,Pizza,5,766.98,3834.9,PayPal,0,29,Pending,BGC Taguig,
+ORD-00741,CUST-2426,6/27/2024,09:37:26,Tacos,Mexican,5,817.05,4085.25,GCash,15,39,Delivered,Pateros,4.8
+ORD-00742,CUST-6119,12/11/2024,07:48:47,Hotdog,Fast Food,1,291.77,291.77,Credit Card,0,69,Cancelled,Antipolo Rizal,
+ORD-00743,CUST-9720,10/21/2024,13:40:29,Ramen,Japanese,2,85,170,GCash,40,29,Delivered,Pateros,3.2
+ORD-00744,CUST-9422,9/17/2024,15:19:46,BBQ Chicken Pizza,Pizza,3,146.94,440.82,Credit Card,35,39,Delivered,Las Piñas,2.8
+ORD-00745,CUST-5641,7/29/2024,16:44:02,Green Curry,Thai,5,341.99,1709.95,Cash on Delivery,49,29,Delivered,Paranaque,4.9
+ORD-00746,CUST-9856,3/7/2024,12:23:54,Nuggets,Fast Food,3,647.08,1941.24,PayMaya,0,39,Cancelled,BGC Taguig,
+ORD-00747,CUST-2735,2/20/2024,12:22:39,Fries,Fast Food,4,99.26,397.04,PayMaya,0,0,Pending,BGC Taguig,
+ORD-00748,CUST-8304,2/3/2024,10:41:33,Grilled Salmon,Seafood,4,154.47,617.88,Cash on Delivery,90,69,Delivered,Navotas,4.6
+ORD-00749,CUST-9740,5/1/2024,08:09:28,Pad Thai,Thai,2,617.57,1235.14,Credit Card,0,69,Pending,Pateros,
+ORD-00750,CUST-8672,8/8/2024,12:10:47,Veggie Pizza,Pizza,1,404.88,404.88,Credit Card,0,69,Refunded,Pateros,
+ORD-00751,CUST-5227,4/30/2024,13:03:36,Shrimp Scampi,Seafood,4,544.87,2179.48,GCash,43,29,Delivered,Valenzuela,4.7
+ORD-00752,CUST-2849,3/12/2024,04:58:28,Pad Thai,Thai,3,617.57,1852.71,GCash,77,0,Delivered,Dasmariñas Cavite,2.7
+ORD-00753,CUST-3087,6/28/2024,03:05:02,Spaghetti Carbonara,Pasta,3,248.35,745.05,Cash on Delivery,0,39,Refunded,Mandaluyong,
+ORD-00754,CUST-2162,6/6/2024,13:16:02,Margherita Pizza,Pizza,3,766.98,2300.94,GCash,0,69,Cancelled,Imus Cavite,
+ORD-00755,CUST-3605,6/28/2024,00:35:49,Burrito,Mexican,5,339.18,1695.9,PayMaya,45,59,Delivered,Valenzuela,3.1
+ORD-00756,CUST-8063,1/26/2024,15:43:23,Pad Thai,Thai,2,617.57,1235.14,PayMaya,0,69,Refunded,Antipolo Rizal,
+ORD-00757,CUST-3835,11/1/2024,18:25:02,Pad Thai,Thai,5,617.57,3087.85,PayPal,0,29,Pending,Quezon City,
+ORD-00758,CUST-2599,10/14/2024,03:24:01,Coffee,Beverage,4,718.64,2874.56,PayMaya,90,59,Delivered,Marikina City,3.7
+ORD-00759,CUST-7208,4/29/2024,15:06:03,Burrito,Mexican,1,339.18,339.18,GCash,0,0,Cancelled,Dasmariñas Cavite,
+ORD-00760,CUST-1003,9/7/2024,11:44:03,Chicken Wings,Fast Food,1,251.87,251.87,Debit Card,32,59,Delivered,Pasig City,4.8
+ORD-00761,CUST-6187,6/24/2024,22:01:39,Cheesecake,Dessert,3,371.47,1114.41,GCash,88,49,Delivered,Antipolo Rizal,3
+ORD-00762,CUST-2462,11/4/2024,11:50:50,Ramen,Japanese,4,85,340,Cash on Delivery,0,39,Pending,Makati City,
+ORD-00763,CUST-5819,8/25/2024,11:30:24,Grilled Chicken,Grill,4,492.9,1971.6,Credit Card,0,29,Refunded,Navotas,
+ORD-00764,CUST-5623,12/15/2024,22:38:03,Ice Cream,Dessert,1,505.07,505.07,Credit Card,86,39,Delivered,Paranaque,2.8
+ORD-00765,CUST-7271,6/16/2024,15:52:48,Iced Tea,Beverage,4,556.26,2225.04,PayMaya,0,39,Pending,Valenzuela,
+ORD-00766,CUST-8780,6/18/2024,00:15:54,Cheesecake,Dessert,2,371.47,742.94,Debit Card,0,29,Pending,Las Piñas,
+ORD-00767,CUST-3527,8/3/2024,16:54:15,Tacos,Mexican,3,817.05,2451.15,GCash,0,49,Refunded,Pasig City,
+ORD-00768,CUST-3359,2/22/2024,03:33:23,Burger,Fast Food,1,572.36,572.36,PayPal,0,0,Pending,Dasmariñas Cavite,
+ORD-00769,CUST-8471,9/12/2024,12:19:16,Grilled Salmon,Seafood,2,154.47,308.94,PayPal,32,69,Delivered,Cainta Rizal,4.5
+ORD-00770,CUST-8373,12/27/2024,07:07:37,Grilled Salmon,Seafood,5,154.47,772.35,PayMaya,73,59,Delivered,Navotas,3.6
+ORD-00771,CUST-9161,3/28/2024,16:03:28,Lasagna,Pasta,4,469.12,1876.48,PayPal,0,0,Cancelled,Paranaque,
+ORD-00772,CUST-1620,10/3/2024,13:31:57,Grilled Chicken,Grill,3,492.9,1478.7,Cash on Delivery,84,59,Delivered,Dasmariñas Cavite,3.4
+ORD-00773,CUST-2311,9/30/2024,17:58:53,Tom Yum Soup,Thai,1,199.72,199.72,Debit Card,0,49,Cancelled,Bacoor Cavite,
+ORD-00774,CUST-9574,11/29/2024,17:43:43,Cobb Salad,Salad,4,533.73,2134.92,Cash on Delivery,0,0,Cancelled,Quezon City,
+ORD-00775,CUST-9834,4/5/2024,05:43:17,Steak,Grill,1,701.49,701.49,Cash on Delivery,0,69,Pending,Caloocan,
+ORD-00776,CUST-8681,8/26/2024,01:56:19,Chicken Wings,Fast Food,3,251.87,755.61,PayMaya,0,0,Cancelled,Bacoor Cavite,
+ORD-00777,CUST-7897,12/17/2024,21:02:43,Steak,Grill,5,701.49,3507.45,GCash,0,39,Pending,Caloocan,
+ORD-00778,CUST-5981,4/22/2024,07:37:05,Spaghetti Carbonara,Pasta,1,248.35,248.35,PayPal,0,59,Pending,Antipolo Rizal,
+ORD-00779,CUST-1845,4/11/2024,03:30:21,Chicken Wings,Fast Food,4,251.87,1007.48,PayPal,0,29,Cancelled,Caloocan,
+ORD-00780,CUST-2259,11/10/2024,03:27:18,Lemonade,Beverage,1,524.56,524.56,GCash,77,0,Delivered,Muntinlupa,2.8
+ORD-00781,CUST-3860,2/21/2024,11:21:02,Lemonade,Beverage,3,524.56,1573.68,Cash on Delivery,47,0,Delivered,Pasig City,4.4
+ORD-00782,CUST-5280,9/12/2024,23:46:33,Fish and Chips,Seafood,3,732.57,2197.71,PayPal,0,29,Refunded,Paranaque,
+ORD-00783,CUST-6617,7/7/2024,07:46:05,Lasagna,Pasta,5,469.12,2345.6,Credit Card,0,0,Refunded,Pasig City,
+ORD-00784,CUST-7277,8/19/2024,06:52:23,Hawaiian Pizza,Pizza,4,102.94,411.76,Debit Card,0,49,Refunded,Pateros,
+ORD-00785,CUST-6653,10/8/2024,22:48:07,Spaghetti Carbonara,Pasta,2,248.35,496.7,Credit Card,0,69,Cancelled,Muntinlupa,
+ORD-00786,CUST-8803,10/20/2024,09:37:14,BBQ Chicken Pizza,Pizza,1,146.94,146.94,PayPal,74,49,Delivered,Imus Cavite,3.7
+ORD-00787,CUST-8122,3/31/2024,17:52:52,Tacos,Mexican,4,817.05,3268.2,Credit Card,48,29,Delivered,Caloocan,3.8
+ORD-00788,CUST-9687,12/26/2024,02:20:25,Fish and Chips,Seafood,4,732.57,2930.28,PayPal,0,39,Pending,BGC Taguig,
+ORD-00789,CUST-5466,2/7/2024,19:30:04,Cheesecake,Dessert,3,371.47,1114.41,GCash,0,49,Refunded,Muntinlupa,
+ORD-00790,CUST-7408,4/13/2024,17:26:19,Margherita Pizza,Pizza,3,766.98,2300.94,PayMaya,0,59,Pending,Paranaque,
+ORD-00791,CUST-3947,10/12/2024,04:17:50,Iced Tea,Beverage,2,556.26,1112.52,GCash,0,39,Cancelled,Imus Cavite,
+ORD-00792,CUST-8306,1/5/2024,02:35:38,Burger,Fast Food,1,572.36,572.36,GCash,67,0,Delivered,Paranaque,3.8
+ORD-00793,CUST-1931,10/8/2024,15:49:33,Sushi Roll,Japanese,3,703.26,2109.78,Cash on Delivery,19,0,Delivered,Las Piñas,4
+ORD-00794,CUST-4027,8/20/2024,18:40:22,BBQ Chicken Pizza,Pizza,1,146.94,146.94,Credit Card,31,49,Delivered,Marikina City,4.1
+ORD-00795,CUST-8429,4/8/2024,09:15:36,Sushi Roll,Japanese,4,703.26,2813.04,GCash,0,0,Pending,San Juan,
+ORD-00796,CUST-7271,9/25/2024,19:58:18,Tempura,Japanese,3,700.48,2101.44,PayMaya,24,39,Delivered,Malabon,4.4
+ORD-00797,CUST-4287,1/24/2024,07:47:13,Greek Salad,Salad,3,249.74,749.22,Cash on Delivery,71,0,Delivered,Valenzuela,3.7
+ORD-00798,CUST-2740,3/10/2024,07:12:05,BBQ Ribs,Grill,1,641.89,641.89,PayMaya,84,49,Delivered,Muntinlupa,3
+ORD-00799,CUST-8305,2/10/2024,02:42:20,Hotdog,Fast Food,1,291.77,291.77,Credit Card,88,69,Delivered,Dasmariñas Cavite,3.1
+ORD-00800,CUST-5365,2/27/2024,19:25:20,Burger,Fast Food,1,572.36,572.36,Debit Card,0,49,Pending,Malabon,
+ORD-00801,CUST-9039,12/17/2024,07:38:47,Burrito,Mexican,5,339.18,1695.9,PayMaya,80,69,Delivered,San Juan,4.8
+ORD-00802,CUST-8898,6/5/2024,20:44:22,Nuggets,Fast Food,5,647.08,3235.4,Credit Card,15,49,Delivered,Antipolo Rizal,4.9
+ORD-00803,CUST-7563,7/26/2024,21:23:44,Green Curry,Thai,3,341.99,1025.97,Credit Card,0,39,Pending,Quezon City,
+ORD-00804,CUST-3893,5/21/2024,21:21:31,Cheesecake,Dessert,3,371.47,1114.41,Cash on Delivery,73,39,Delivered,BGC Taguig,4.1
+ORD-00805,CUST-2749,5/29/2024,04:39:53,Penne Arrabiata,Pasta,3,100.43,301.29,PayPal,0,49,Pending,Navotas,
+ORD-00806,CUST-3292,7/7/2024,22:32:30,Pepperoni Pizza,Pizza,4,601.06,2404.24,Credit Card,0,29,Pending,Las Piñas,
+ORD-00807,CUST-6041,1/10/2024,20:24:54,Iced Tea,Beverage,2,556.26,1112.52,PayMaya,64,0,Delivered,Imus Cavite,4.5
+ORD-00808,CUST-1701,11/19/2024,23:46:34,Fish and Chips,Seafood,1,732.57,732.57,PayMaya,58,0,Delivered,Mandaluyong,3.3
+ORD-00809,CUST-3440,3/23/2024,04:59:00,Chocolate Cake,Dessert,4,829.3,3317.2,PayPal,0,59,Pending,Antipolo Rizal,
+ORD-00810,CUST-9010,3/31/2024,11:35:01,Nuggets,Fast Food,1,647.08,647.08,PayPal,0,29,Pending,Makati City,
+ORD-00811,CUST-1818,7/2/2024,00:05:07,Lemonade,Beverage,1,524.56,524.56,GCash,31,0,Delivered,Mandaluyong,2.9
+ORD-00812,CUST-2047,6/26/2024,03:56:54,Lemonade,Beverage,2,524.56,1049.12,Credit Card,0,59,Refunded,Mandaluyong,
+ORD-00813,CUST-7586,7/12/2024,01:42:47,Fruit Shake,Beverage,5,743.51,3717.55,GCash,23,29,Delivered,Mandaluyong,3.6
+ORD-00814,CUST-3841,9/22/2024,16:09:57,Coffee,Beverage,5,718.64,3593.2,GCash,56,29,Delivered,Quezon City,4.4
+ORD-00815,CUST-3753,2/16/2024,21:25:46,Cobb Salad,Salad,2,533.73,1067.46,PayPal,0,49,Refunded,Navotas,
+ORD-00816,CUST-7162,8/2/2024,22:08:02,Spaghetti Carbonara,Pasta,4,248.35,993.4,Debit Card,89,0,Delivered,Makati City,2.8
+ORD-00817,CUST-5648,12/7/2024,14:43:02,BBQ Ribs,Grill,1,641.89,641.89,PayMaya,15,29,Delivered,Dasmariñas Cavite,4.8
+ORD-00818,CUST-4919,9/25/2024,21:14:50,Veggie Pizza,Pizza,2,404.88,809.76,Debit Card,49,59,Delivered,Cainta Rizal,3.6
+ORD-00819,CUST-5934,9/25/2024,14:51:53,Hotdog,Fast Food,5,291.77,1458.85,GCash,78,59,Delivered,San Juan,4.9
+ORD-00820,CUST-6929,1/2/2024,18:35:45,Ice Cream,Dessert,2,505.07,1010.14,Cash on Delivery,30,59,Delivered,Bacoor Cavite,4.9
+ORD-00821,CUST-3444,3/26/2024,03:48:06,Shrimp Scampi,Seafood,2,544.87,1089.74,PayPal,21,29,Delivered,Dasmariñas Cavite,2.8
+ORD-00822,CUST-1885,7/12/2024,05:10:27,Lasagna,Pasta,2,469.12,938.24,PayPal,0,0,Pending,Navotas,
+ORD-00823,CUST-8424,4/20/2024,16:59:38,Fettuccine Alfredo,Pasta,4,233.1,932.4,Credit Card,57,59,Delivered,Mandaluyong,4.5
+ORD-00824,CUST-2901,10/14/2024,13:11:08,Chicken Wings,Fast Food,5,251.87,1259.35,Credit Card,35,0,Delivered,Paranaque,3.7
+ORD-00825,CUST-7865,10/7/2024,03:57:50,Fish and Chips,Seafood,5,732.57,3662.85,Debit Card,0,39,Cancelled,Malabon,
+ORD-00826,CUST-4276,3/30/2024,08:20:41,BBQ Chicken Pizza,Pizza,3,146.94,440.82,PayMaya,27,29,Delivered,Paranaque,4.3
+ORD-00827,CUST-8454,1/29/2024,13:20:47,Steak,Grill,5,701.49,3507.45,Debit Card,21,49,Delivered,Valenzuela,2.9
+ORD-00828,CUST-6875,5/25/2024,01:07:59,Veggie Pizza,Pizza,4,404.88,1619.52,GCash,0,29,Pending,Las Piñas,
+ORD-00829,CUST-1977,5/10/2024,10:44:03,Veggie Pizza,Pizza,1,404.88,404.88,GCash,0,59,Pending,Pasig City,
+ORD-00830,CUST-5835,2/13/2024,03:36:48,Shrimp Scampi,Seafood,4,544.87,2179.48,Cash on Delivery,36,39,Delivered,Marikina City,3
+ORD-00831,CUST-4763,11/2/2024,15:06:39,Lemonade,Beverage,2,524.56,1049.12,Credit Card,0,59,Cancelled,San Juan,
+ORD-00832,CUST-8757,11/28/2024,19:34:27,Chocolate Cake,Dessert,4,829.3,3317.2,PayMaya,0,29,Refunded,Muntinlupa,
+ORD-00833,CUST-3440,1/6/2024,15:11:08,Grilled Salmon,Seafood,2,154.47,308.94,Cash on Delivery,56,49,Delivered,Makati City,3.9
+ORD-00834,CUST-7460,6/11/2024,05:54:57,Hotdog,Fast Food,1,291.77,291.77,PayMaya,79,0,Delivered,Mandaluyong,3.6
+ORD-00835,CUST-7662,6/24/2024,17:03:33,BBQ Ribs,Grill,2,641.89,1283.78,Debit Card,86,0,Delivered,Pasig City,4.2
+ORD-00836,CUST-1260,5/19/2024,04:34:59,Sushi Roll,Japanese,2,703.26,1406.52,PayMaya,0,0,Pending,Caloocan,
+ORD-00837,CUST-1399,3/3/2024,20:06:42,Shrimp Scampi,Seafood,5,544.87,2724.35,PayMaya,0,59,Pending,Pateros,
+ORD-00838,CUST-1022,10/26/2024,18:01:25,Veggie Pizza,Pizza,4,404.88,1619.52,PayPal,62,69,Delivered,Quezon City,3.7
+ORD-00839,CUST-9887,5/29/2024,11:20:05,Pad Thai,Thai,5,617.57,3087.85,Cash on Delivery,52,49,Delivered,Las Piñas,4.4
+ORD-00840,CUST-6963,11/1/2024,21:49:12,Pepperoni Pizza,Pizza,5,601.06,3005.3,Credit Card,22,59,Delivered,Mandaluyong,4.9
+ORD-00841,CUST-6989,5/28/2024,17:23:57,Tom Yum Soup,Thai,4,199.72,798.88,GCash,0,0,Cancelled,Marikina City,
+ORD-00842,CUST-4354,9/8/2024,17:24:25,Ice Cream,Dessert,1,505.07,505.07,Debit Card,0,69,Cancelled,Malabon,
+ORD-00843,CUST-4437,4/2/2024,16:13:04,Cheesecake,Dessert,1,371.47,371.47,PayPal,0,49,Pending,Paranaque,
+ORD-00844,CUST-7929,5/4/2024,10:56:21,Green Curry,Thai,3,341.99,1025.97,GCash,0,69,Cancelled,BGC Taguig,
+ORD-00845,CUST-3010,1/25/2024,14:38:36,Tom Yum Soup,Thai,3,199.72,599.16,PayMaya,77,59,Delivered,Imus Cavite,3.8
+ORD-00846,CUST-2075,9/20/2024,10:17:29,Cheesecake,Dessert,3,371.47,1114.41,Debit Card,62,69,Delivered,Pateros,4.9
+ORD-00847,CUST-5521,2/3/2024,21:46:35,Pepperoni Pizza,Pizza,4,601.06,2404.24,Credit Card,51,0,Delivered,Pasig City,2.8
+ORD-00848,CUST-1371,7/11/2024,18:07:08,Hawaiian Pizza,Pizza,2,102.94,205.88,GCash,0,69,Cancelled,San Juan,
+ORD-00849,CUST-1351,9/22/2024,00:27:37,Cheesecake,Dessert,2,371.47,742.94,GCash,59,49,Delivered,Las Piñas,3.6
+ORD-00850,CUST-6503,1/25/2024,10:43:55,Fries,Fast Food,2,99.26,198.52,PayMaya,0,59,Refunded,Antipolo Rizal,
+ORD-00851,CUST-9686,5/13/2024,03:03:26,Tempura,Japanese,4,700.48,2801.92,Cash on Delivery,0,69,Cancelled,Pateros,
+ORD-00852,CUST-4715,6/26/2024,20:56:07,Ramen,Japanese,5,85,425,PayMaya,54,29,Delivered,Navotas,4.5
+ORD-00853,CUST-3634,4/21/2024,21:43:05,Chicken Wings,Fast Food,2,251.87,503.74,PayPal,51,49,Delivered,Imus Cavite,4.9
+ORD-00854,CUST-3514,4/20/2024,18:41:27,Lasagna,Pasta,2,469.12,938.24,Debit Card,0,69,Refunded,Paranaque,
+ORD-00855,CUST-8223,2/15/2024,09:44:54,Hotdog,Fast Food,3,291.77,875.31,GCash,0,29,Cancelled,Navotas,
+ORD-00856,CUST-6192,3/12/2024,15:37:58,Fettuccine Alfredo,Pasta,5,233.1,1165.5,GCash,0,0,Pending,Pasig City,
+ORD-00857,CUST-1408,5/24/2024,19:49:08,Fish and Chips,Seafood,5,732.57,3662.85,PayMaya,83,39,Delivered,Dasmariñas Cavite,2.8
+ORD-00858,CUST-9948,10/25/2024,11:06:30,Hawaiian Pizza,Pizza,4,102.94,411.76,Cash on Delivery,34,0,Delivered,Malabon,4.9
+ORD-00859,CUST-8243,9/8/2024,08:45:03,Sushi Roll,Japanese,4,703.26,2813.04,GCash,88,69,Delivered,Mandaluyong,2.9
+ORD-00860,CUST-7580,10/11/2024,03:23:02,Steak,Grill,1,701.49,701.49,Cash on Delivery,85,0,Delivered,Paranaque,3.3
+ORD-00861,CUST-9625,6/22/2024,04:46:00,Green Curry,Thai,1,341.99,341.99,Debit Card,22,59,Delivered,Muntinlupa,4.1
+ORD-00862,CUST-2431,3/17/2024,00:12:08,Fries,Fast Food,1,99.26,99.26,Cash on Delivery,0,49,Cancelled,Valenzuela,
+ORD-00863,CUST-9381,3/16/2024,12:24:20,BBQ Ribs,Grill,3,641.89,1925.67,Credit Card,0,59,Cancelled,Navotas,
+ORD-00864,CUST-6651,6/3/2024,09:30:32,Hawaiian Pizza,Pizza,4,102.94,411.76,GCash,64,39,Delivered,Caloocan,2.5
+ORD-00865,CUST-8249,6/22/2024,01:04:10,Ice Cream,Dessert,1,505.07,505.07,GCash,71,69,Delivered,Marikina City,5
+ORD-00866,CUST-4404,11/8/2024,21:24:52,Grilled Salmon,Seafood,4,154.47,617.88,GCash,90,59,Delivered,Dasmariñas Cavite,2.7
+ORD-00867,CUST-7708,12/2/2024,21:55:36,Chocolate Cake,Dessert,3,829.3,2487.9,PayPal,90,49,Delivered,Muntinlupa,2.7
+ORD-00868,CUST-7254,6/9/2024,23:33:02,Lasagna,Pasta,5,469.12,2345.6,GCash,87,29,Delivered,Imus Cavite,3
+ORD-00869,CUST-5979,7/9/2024,12:35:21,Hotdog,Fast Food,3,291.77,875.31,PayMaya,0,59,Refunded,Imus Cavite,
+ORD-00870,CUST-8742,10/14/2024,07:57:28,Shrimp Scampi,Seafood,2,544.87,1089.74,Credit Card,15,29,Delivered,Caloocan,3.2
+ORD-00871,CUST-5009,6/11/2024,00:10:58,Lasagna,Pasta,4,469.12,1876.48,Credit Card,0,69,Pending,Mandaluyong,
+ORD-00872,CUST-8144,10/23/2024,23:41:30,Cobb Salad,Salad,4,533.73,2134.92,GCash,61,59,Delivered,Dasmariñas Cavite,3.7
+ORD-00873,CUST-1287,9/26/2024,14:49:59,BBQ Chicken Pizza,Pizza,3,146.94,440.82,GCash,0,69,Cancelled,Marikina City,
+ORD-00874,CUST-3675,8/13/2024,21:24:46,Chicken Wings,Fast Food,2,251.87,503.74,Credit Card,74,69,Delivered,Muntinlupa,2.8
+ORD-00875,CUST-2258,5/20/2024,06:17:14,Quesadilla,Mexican,3,151.41,454.23,Cash on Delivery,52,39,Delivered,Las Piñas,3.8
+ORD-00876,CUST-9908,10/24/2024,15:45:40,Lasagna,Pasta,1,469.12,469.12,GCash,0,29,Cancelled,Malabon,
+ORD-00877,CUST-6939,11/17/2024,02:32:22,Ramen,Japanese,3,85,255,Credit Card,0,69,Pending,Imus Cavite,
+ORD-00878,CUST-8944,8/13/2024,06:25:35,Green Curry,Thai,2,341.99,683.98,PayMaya,32,59,Delivered,Malabon,3.2
+ORD-00879,CUST-4087,12/23/2024,15:28:43,Spaghetti Carbonara,Pasta,1,248.35,248.35,Cash on Delivery,34,59,Delivered,Cainta Rizal,3.1
+ORD-00880,CUST-2867,9/24/2024,20:01:48,Chocolate Cake,Dessert,5,829.3,4146.5,PayMaya,0,59,Pending,Pateros,
+ORD-00881,CUST-1284,12/21/2024,18:01:45,Nuggets,Fast Food,1,647.08,647.08,PayMaya,0,29,Refunded,Navotas,
+ORD-00882,CUST-9570,5/1/2024,00:04:30,Tom Yum Soup,Thai,2,199.72,399.44,GCash,0,49,Refunded,Marikina City,
+ORD-00883,CUST-4643,10/2/2024,16:41:59,Ramen,Japanese,1,85,85,Debit Card,0,0,Pending,Pasig City,
+ORD-00884,CUST-7960,9/24/2024,05:03:51,Pesto Pasta,Pasta,3,580.41,1741.23,PayPal,41,29,Delivered,Mandaluyong,5
+ORD-00885,CUST-1696,1/31/2024,04:32:43,Fries,Fast Food,4,99.26,397.04,Debit Card,0,49,Refunded,Mandaluyong,
+ORD-00886,CUST-1709,1/13/2024,17:39:00,Grilled Chicken,Grill,5,492.9,2464.5,Credit Card,75,0,Delivered,Caloocan,4.8
+ORD-00887,CUST-4365,9/16/2024,06:21:23,Burger,Fast Food,1,572.36,572.36,Cash on Delivery,0,0,Refunded,Las Piñas,
+ORD-00888,CUST-6698,3/12/2024,18:17:29,Green Curry,Thai,1,341.99,341.99,GCash,33,69,Delivered,Marikina City,4.9
+ORD-00889,CUST-1229,11/28/2024,02:27:52,Grilled Chicken,Grill,5,492.9,2464.5,Cash on Delivery,79,59,Delivered,Las Piñas,2.7
+ORD-00890,CUST-2616,10/4/2024,23:50:52,Penne Arrabiata,Pasta,3,100.43,301.29,Debit Card,83,0,Delivered,Bacoor Cavite,4.9
+ORD-00891,CUST-4033,11/26/2024,14:39:40,Steak,Grill,3,701.49,2104.47,PayMaya,0,59,Pending,Mandaluyong,
+ORD-00892,CUST-2848,3/11/2024,05:37:49,Green Curry,Thai,4,341.99,1367.96,GCash,42,59,Delivered,Mandaluyong,3.1
+ORD-00893,CUST-1665,6/29/2024,22:31:06,BBQ Chicken Pizza,Pizza,5,146.94,734.7,Credit Card,78,39,Delivered,Malabon,4.3
+ORD-00894,CUST-8273,7/10/2024,17:44:12,BBQ Chicken Pizza,Pizza,4,146.94,587.76,Debit Card,73,59,Delivered,Imus Cavite,4.3
+ORD-00895,CUST-7020,6/7/2024,04:08:43,Sushi Roll,Japanese,4,703.26,2813.04,Debit Card,23,49,Delivered,Makati City,4.8
+ORD-00896,CUST-2392,9/18/2024,19:36:59,BBQ Ribs,Grill,1,641.89,641.89,Credit Card,71,59,Delivered,Pasig City,4.1
+ORD-00897,CUST-4261,6/2/2024,07:54:34,Burrito,Mexican,5,339.18,1695.9,GCash,36,0,Delivered,Las Piñas,3.4
+ORD-00898,CUST-5472,8/19/2024,01:26:12,Burrito,Mexican,1,339.18,339.18,PayPal,69,69,Delivered,Valenzuela,3.7
+ORD-00899,CUST-8448,5/18/2024,07:04:02,Steak,Grill,5,701.49,3507.45,Credit Card,77,59,Delivered,Mandaluyong,3.2
+ORD-00900,CUST-1865,4/7/2024,08:35:55,BBQ Ribs,Grill,4,641.89,2567.56,Credit Card,32,0,Delivered,Dasmariñas Cavite,2.7
+ORD-00901,CUST-2578,9/20/2024,08:25:10,Fries,Fast Food,2,99.26,198.52,Credit Card,56,29,Delivered,Bacoor Cavite,3.3
+ORD-00902,CUST-9270,10/25/2024,02:17:26,BBQ Ribs,Grill,4,641.89,2567.56,GCash,52,69,Delivered,Imus Cavite,3.7
+ORD-00903,CUST-2951,5/13/2024,10:43:47,Cheesecake,Dessert,5,371.47,1857.35,PayMaya,19,49,Delivered,Pateros,4.7
+ORD-00904,CUST-5965,5/2/2024,03:54:15,Tacos,Mexican,4,817.05,3268.2,PayPal,19,0,Delivered,Marikina City,2.9
+ORD-00905,CUST-9037,7/9/2024,20:55:19,Grilled Salmon,Seafood,2,154.47,308.94,PayPal,64,49,Delivered,Imus Cavite,4.4
+ORD-00906,CUST-9301,9/23/2024,04:09:00,Cheesecake,Dessert,5,371.47,1857.35,Credit Card,75,59,Delivered,Valenzuela,4.6
+ORD-00907,CUST-1461,4/12/2024,06:58:54,BBQ Ribs,Grill,5,641.89,3209.45,Cash on Delivery,60,39,Delivered,BGC Taguig,3.3
+ORD-00908,CUST-1440,2/19/2024,18:53:33,Tom Yum Soup,Thai,3,199.72,599.16,PayPal,0,69,Refunded,Malabon,
+ORD-00909,CUST-5001,5/27/2024,19:12:03,Margherita Pizza,Pizza,4,766.98,3067.92,Debit Card,60,49,Delivered,Paranaque,3.4
+ORD-00910,CUST-3781,9/8/2024,16:34:11,Ramen,Japanese,5,85,425,Credit Card,23,39,Delivered,Imus Cavite,2.8
+ORD-00911,CUST-9433,5/6/2024,15:37:45,Hotdog,Fast Food,4,291.77,1167.08,PayMaya,0,49,Pending,Muntinlupa,
+ORD-00912,CUST-6282,1/8/2024,22:09:46,Steak,Grill,5,701.49,3507.45,Cash on Delivery,55,49,Delivered,Mandaluyong,3.9
+ORD-00913,CUST-4373,11/9/2024,22:08:58,BBQ Ribs,Grill,1,641.89,641.89,GCash,0,69,Pending,Dasmariñas Cavite,
+ORD-00914,CUST-6952,7/14/2024,06:08:32,Pad Thai,Thai,2,617.57,1235.14,PayMaya,0,39,Cancelled,Las Piñas,
+ORD-00915,CUST-7586,7/11/2024,23:55:32,Nuggets,Fast Food,5,647.08,3235.4,Debit Card,51,39,Delivered,Cainta Rizal,2.6
+ORD-00916,CUST-9700,10/15/2024,12:13:05,Pepperoni Pizza,Pizza,5,601.06,3005.3,PayMaya,90,39,Delivered,San Juan,3.2
+ORD-00917,CUST-9268,3/22/2024,10:54:38,Green Curry,Thai,1,341.99,341.99,GCash,0,39,Pending,San Juan,
+ORD-00918,CUST-9443,9/14/2024,15:51:52,Cheesecake,Dessert,3,371.47,1114.41,PayMaya,68,49,Delivered,Imus Cavite,3.1
+ORD-00919,CUST-9178,3/11/2024,03:19:18,Fries,Fast Food,5,99.26,496.3,Debit Card,0,29,Refunded,Pateros,
+ORD-00920,CUST-1981,4/14/2024,01:20:38,Cheesecake,Dessert,5,371.47,1857.35,Cash on Delivery,0,49,Refunded,Las Piñas,
+ORD-00921,CUST-5919,5/21/2024,11:17:09,Shrimp Scampi,Seafood,2,544.87,1089.74,PayMaya,34,69,Delivered,San Juan,4.2
+ORD-00922,CUST-5373,5/3/2024,18:03:46,Nuggets,Fast Food,2,647.08,1294.16,GCash,0,49,Refunded,Marikina City,
+ORD-00923,CUST-1453,4/9/2024,14:15:21,Fruit Shake,Beverage,2,743.51,1487.02,Debit Card,45,0,Delivered,Caloocan,2.9
+ORD-00924,CUST-4309,6/29/2024,06:16:55,BBQ Ribs,Grill,5,641.89,3209.45,Debit Card,69,69,Delivered,Muntinlupa,4.8
+ORD-00925,CUST-3883,2/22/2024,23:37:32,Fries,Fast Food,3,99.26,297.78,PayPal,0,39,Refunded,BGC Taguig,
+ORD-00926,CUST-2041,10/7/2024,13:56:44,BBQ Ribs,Grill,1,641.89,641.89,PayMaya,25,39,Delivered,Navotas,4
+ORD-00927,CUST-3302,9/17/2024,20:26:14,Pepperoni Pizza,Pizza,4,601.06,2404.24,Debit Card,0,69,Refunded,Mandaluyong,
+ORD-00928,CUST-9605,8/9/2024,17:51:27,Grilled Chicken,Grill,1,492.9,492.9,GCash,0,69,Cancelled,Dasmariñas Cavite,
+ORD-00929,CUST-6134,12/9/2024,12:44:31,Pepperoni Pizza,Pizza,2,601.06,1202.12,GCash,0,0,Cancelled,Antipolo Rizal,
+ORD-00930,CUST-4507,10/13/2024,07:32:27,Tacos,Mexican,2,817.05,1634.1,GCash,42,29,Delivered,Pateros,2.8
+ORD-00931,CUST-2850,6/7/2024,14:20:09,Greek Salad,Salad,5,249.74,1248.7,GCash,77,59,Delivered,Imus Cavite,3.4
+ORD-00932,CUST-7025,6/13/2024,13:55:41,Steak,Grill,2,701.49,1402.98,GCash,33,39,Delivered,Makati City,3.7
+ORD-00933,CUST-1895,9/7/2024,15:32:29,Fruit Shake,Beverage,1,743.51,743.51,PayPal,0,69,Refunded,Paranaque,
+ORD-00934,CUST-4872,4/8/2024,05:58:17,Ice Cream,Dessert,4,505.07,2020.28,PayMaya,61,69,Delivered,Valenzuela,2.8
+ORD-00935,CUST-3625,1/4/2024,01:19:02,Burrito,Mexican,3,339.18,1017.54,PayMaya,26,29,Delivered,Malabon,3.2
+ORD-00936,CUST-7765,12/7/2024,13:13:43,Quesadilla,Mexican,1,151.41,151.41,GCash,25,49,Delivered,San Juan,3.7
+ORD-00937,CUST-9295,12/6/2024,12:00:24,Margherita Pizza,Pizza,2,766.98,1533.96,Credit Card,0,39,Pending,Navotas,
+ORD-00938,CUST-8426,6/12/2024,10:47:51,Fruit Shake,Beverage,5,743.51,3717.55,PayPal,0,39,Pending,Makati City,
+ORD-00939,CUST-3229,10/22/2024,22:07:33,Chicken Wings,Fast Food,2,251.87,503.74,Credit Card,0,49,Pending,Valenzuela,
+ORD-00940,CUST-2815,3/18/2024,16:50:13,Ramen,Japanese,3,85,255,Debit Card,0,0,Cancelled,Paranaque,
+ORD-00941,CUST-6233,7/19/2024,12:52:44,Veggie Pizza,Pizza,5,404.88,2024.4,PayMaya,0,49,Pending,Dasmariñas Cavite,
+ORD-00942,CUST-4254,12/5/2024,05:39:52,Veggie Pizza,Pizza,3,404.88,1214.64,Credit Card,90,39,Delivered,San Juan,4.5
+ORD-00943,CUST-1376,5/22/2024,18:16:34,Lasagna,Pasta,4,469.12,1876.48,Cash on Delivery,88,29,Delivered,Cainta Rizal,2.6
+ORD-00944,CUST-3764,8/31/2024,08:35:25,Pesto Pasta,Pasta,1,580.41,580.41,Credit Card,40,39,Delivered,Valenzuela,4.3
+ORD-00945,CUST-3787,8/28/2024,00:12:54,Grilled Salmon,Seafood,5,154.47,772.35,Cash on Delivery,34,0,Delivered,Mandaluyong,4.9
+ORD-00946,CUST-9096,1/6/2024,11:33:37,Chocolate Cake,Dessert,4,829.3,3317.2,Credit Card,0,49,Refunded,Paranaque,
+ORD-00947,CUST-5717,10/4/2024,02:53:45,Fettuccine Alfredo,Pasta,2,233.1,466.2,PayPal,0,39,Refunded,Dasmariñas Cavite,
+ORD-00948,CUST-4531,5/28/2024,09:10:59,Veggie Pizza,Pizza,4,404.88,1619.52,GCash,0,29,Refunded,Las Piñas,
+ORD-00949,CUST-1471,6/11/2024,11:07:38,Lasagna,Pasta,4,469.12,1876.48,GCash,0,29,Refunded,Muntinlupa,
+ORD-00950,CUST-8506,4/1/2024,10:53:06,Lemonade,Beverage,4,524.56,2098.24,Credit Card,62,59,Delivered,Makati City,4.2
+ORD-00951,CUST-4476,7/1/2024,02:17:36,Veggie Pizza,Pizza,3,404.88,1214.64,PayPal,0,49,Pending,Valenzuela,
+ORD-00952,CUST-1853,10/2/2024,03:15:43,Grilled Salmon,Seafood,5,154.47,772.35,GCash,24,0,Delivered,Paranaque,3.9
+ORD-00953,CUST-1745,7/1/2024,21:24:29,Green Curry,Thai,5,341.99,1709.95,Credit Card,0,59,Pending,Muntinlupa,
+ORD-00954,CUST-1673,7/14/2024,22:40:20,Lemonade,Beverage,4,524.56,2098.24,Cash on Delivery,65,69,Delivered,Marikina City,3.4
+ORD-00955,CUST-6198,4/11/2024,02:05:38,Spaghetti Carbonara,Pasta,5,248.35,1241.75,PayPal,58,49,Delivered,Bacoor Cavite,2.8
+ORD-00956,CUST-9179,6/17/2024,03:11:48,Hawaiian Pizza,Pizza,3,102.94,308.82,GCash,55,0,Delivered,Navotas,4.9
+ORD-00957,CUST-3703,12/25/2024,17:09:17,Grilled Salmon,Seafood,3,154.47,463.41,GCash,48,59,Delivered,Dasmariñas Cavite,3.3
+ORD-00958,CUST-8208,10/23/2024,13:58:14,Hawaiian Pizza,Pizza,5,102.94,514.7,Credit Card,0,69,Refunded,Las Piñas,
+ORD-00959,CUST-8653,2/27/2024,17:14:46,Chicken Wings,Fast Food,2,251.87,503.74,PayMaya,19,49,Delivered,Mandaluyong,3.2
+ORD-00960,CUST-8499,12/13/2024,15:38:15,BBQ Ribs,Grill,1,641.89,641.89,PayMaya,60,69,Delivered,Mandaluyong,3.9
+ORD-00961,CUST-3959,11/24/2024,11:47:05,Hawaiian Pizza,Pizza,1,102.94,102.94,Debit Card,26,29,Delivered,Bacoor Cavite,4.7
+ORD-00962,CUST-4479,11/15/2024,10:55:28,Cobb Salad,Salad,5,533.73,2668.65,Cash on Delivery,0,59,Pending,Makati City,
+ORD-00963,CUST-2545,7/23/2024,06:49:08,Coffee,Beverage,2,718.64,1437.28,GCash,24,29,Delivered,Makati City,4.4
+ORD-00964,CUST-3519,4/20/2024,09:41:35,BBQ Chicken Pizza,Pizza,4,146.94,587.76,Credit Card,90,0,Delivered,Quezon City,4.6
+ORD-00965,CUST-1095,6/27/2024,17:41:02,Steak,Grill,4,701.49,2805.96,GCash,0,39,Pending,BGC Taguig,
+ORD-00966,CUST-1797,9/11/2024,19:58:24,Lemonade,Beverage,4,524.56,2098.24,PayPal,87,29,Delivered,Caloocan,3
+ORD-00967,CUST-7248,5/5/2024,12:10:14,Chicken Wings,Fast Food,1,251.87,251.87,Credit Card,0,59,Cancelled,Valenzuela,
+ORD-00968,CUST-2461,4/9/2024,02:17:59,Lasagna,Pasta,2,469.12,938.24,Credit Card,0,49,Refunded,Las Piñas,
+ORD-00969,CUST-8083,3/4/2024,06:43:02,Tacos,Mexican,4,817.05,3268.2,PayPal,34,0,Delivered,Caloocan,3.2
+ORD-00970,CUST-9021,12/16/2024,23:24:50,Fruit Shake,Beverage,2,743.51,1487.02,PayMaya,27,39,Delivered,Valenzuela,3.8
+ORD-00971,CUST-2478,7/4/2024,00:44:23,Cobb Salad,Salad,5,533.73,2668.65,PayMaya,0,49,Cancelled,Navotas,
+ORD-00972,CUST-2522,8/26/2024,09:39:44,Lasagna,Pasta,4,469.12,1876.48,Credit Card,0,49,Pending,Bacoor Cavite,
+ORD-00973,CUST-3540,5/12/2024,17:17:34,Shrimp Scampi,Seafood,2,544.87,1089.74,PayMaya,0,69,Pending,Bacoor Cavite,
+ORD-00974,CUST-8825,9/1/2024,11:55:14,Chocolate Cake,Dessert,1,829.3,829.3,GCash,74,49,Delivered,Pasig City,2.7
+ORD-00975,CUST-5841,2/19/2024,15:05:12,Ramen,Japanese,2,85,170,Cash on Delivery,0,49,Cancelled,BGC Taguig,
+ORD-00976,CUST-9366,8/1/2024,23:38:21,Nuggets,Fast Food,1,647.08,647.08,PayMaya,0,0,Cancelled,San Juan,
+ORD-00977,CUST-6823,2/6/2024,16:39:29,Shrimp Scampi,Seafood,5,544.87,2724.35,GCash,0,39,Refunded,Antipolo Rizal,
+ORD-00978,CUST-7438,2/1/2024,18:08:51,Grilled Chicken,Grill,1,492.9,492.9,Credit Card,74,29,Delivered,Quezon City,4.5
+ORD-00979,CUST-8454,6/10/2024,15:44:44,Ramen,Japanese,3,85,255,PayPal,0,69,Cancelled,Pateros,
+ORD-00980,CUST-4458,8/30/2024,06:20:03,Greek Salad,Salad,3,249.74,749.22,Debit Card,0,29,Refunded,Quezon City,
+ORD-00981,CUST-2742,10/17/2024,02:49:04,Fruit Shake,Beverage,3,743.51,2230.53,PayMaya,0,69,Refunded,Imus Cavite,
+ORD-00982,CUST-8539,1/7/2024,22:58:55,Burger,Fast Food,4,572.36,2289.44,PayPal,16,29,Delivered,Valenzuela,4.1
+ORD-00983,CUST-7471,12/3/2024,09:37:16,Fruit Shake,Beverage,4,743.51,2974.04,GCash,61,69,Delivered,Quezon City,4.2
+ORD-00984,CUST-4083,2/18/2024,13:55:06,Veggie Pizza,Pizza,1,404.88,404.88,Credit Card,29,0,Delivered,Las Piñas,4.2
+ORD-00985,CUST-8592,7/5/2024,20:20:14,Hawaiian Pizza,Pizza,2,102.94,205.88,Debit Card,83,29,Delivered,Dasmariñas Cavite,2.7
+ORD-00986,CUST-8947,6/12/2024,20:11:57,Fries,Fast Food,1,99.26,99.26,PayMaya,34,69,Delivered,Makati City,4.3
+ORD-00987,CUST-7418,11/29/2024,21:53:01,Fish and Chips,Seafood,5,732.57,3662.85,Credit Card,40,39,Delivered,Malabon,3.9
+ORD-00988,CUST-5764,1/4/2024,01:23:37,Margherita Pizza,Pizza,4,766.98,3067.92,Credit Card,78,69,Delivered,Dasmariñas Cavite,3.9
+ORD-00989,CUST-8993,6/4/2024,05:17:27,BBQ Ribs,Grill,5,641.89,3209.45,Debit Card,0,69,Cancelled,BGC Taguig,
+ORD-00990,CUST-2040,7/24/2024,04:11:42,Fries,Fast Food,4,99.26,397.04,GCash,0,39,Cancelled,San Juan,
+ORD-00991,CUST-1340,12/11/2024,07:23:27,Steak,Grill,1,701.49,701.49,Debit Card,59,49,Delivered,Caloocan,4.2
+ORD-00992,CUST-6556,10/9/2024,00:45:35,Penne Arrabiata,Pasta,4,100.43,401.72,Cash on Delivery,71,29,Delivered,Pateros,3.8
+ORD-00993,CUST-3654,2/20/2024,22:29:11,Sushi Roll,Japanese,4,703.26,2813.04,Cash on Delivery,61,49,Delivered,Las Piñas,4.5
+ORD-00994,CUST-9063,4/19/2024,16:41:31,Pepperoni Pizza,Pizza,4,601.06,2404.24,Credit Card,37,29,Delivered,San Juan,2.9
+ORD-00995,CUST-6878,7/10/2024,17:51:04,Ramen,Japanese,2,85,170,GCash,86,0,Delivered,Navotas,5
+ORD-00996,CUST-1523,9/19/2024,21:25:29,Spaghetti Carbonara,Pasta,2,248.35,496.7,Credit Card,0,59,Refunded,Malabon,
+ORD-00997,CUST-5224,6/16/2024,05:40:25,BBQ Chicken Pizza,Pizza,5,146.94,734.7,GCash,30,59,Delivered,Navotas,3.1
+ORD-00998,CUST-2706,10/25/2024,19:05:04,Hotdog,Fast Food,5,291.77,1458.85,PayPal,34,69,Delivered,BGC Taguig,4.7
+ORD-00999,CUST-2734,12/25/2024,20:50:13,Fish and Chips,Seafood,4,732.57,2930.28,Cash on Delivery,0,0,Refunded,Cainta Rizal,
+ORD-01000,CUST-2934,10/30/2024,18:13:28,Margherita Pizza,Pizza,5,766.98,3834.9,Debit Card,79,0,Delivered,Navotas,2.9
